@@ -1,0 +1,278 @@
+/* easyOn · Monochrome Liquid Glass. Solid reading surfaces; selective glass. */
+:root { --eo-bg: #080808; background: var(--eo-bg); }
+.ttl-root.easyon-landing {
+  color-scheme: dark;
+  --eo-bg-secondary: #111111;
+  --eo-surface: #1c1c1e;
+  --eo-surface-elevated: #2c2c2e;
+  --eo-surface-interactive: #353537;
+  --eo-text: #f5f5f7;
+  --eo-text-secondary: #a1a1aa;
+  --eo-text-tertiary: #8e8e96;
+  --eo-text-on-glass: #bcbcc5;
+  --eo-silver: #dedee3;
+  --eo-white: #ffffff;
+  --eo-primary: #f5f5f7;
+  --eo-primary-hover: #ffffff;
+  --eo-primary-ink: #080808;
+  --eo-border: rgb(255 255 255 / 9%);
+  --eo-border-raised: rgb(255 255 255 / 16%);
+  --eo-border-active: rgb(255 255 255 / 28%);
+  --eo-border-control: rgb(255 255 255 / 36%);
+  --eo-border-control-hover: rgb(255 255 255 / 48%);
+  --eo-highlight: rgb(255 255 255 / 16%);
+  --eo-highlight-soft: rgb(255 255 255 / 4%);
+  --eo-hover: rgb(255 255 255 / 8%);
+  --eo-glow-a: #444446;
+  --eo-glow-b: #222224;
+  --eo-glow-c: #333335;
+  --eo-light: rgb(255 255 255 / 11%);
+  --eo-light-faint: rgb(255 255 255 / 5%);
+  --eo-selection: #45454b;
+  --eo-glass-solid: #202022;
+  --eo-glass-fill: rgb(28 28 30 / 78%);
+  --eo-glass-sheen: linear-gradient(145deg, rgb(255 255 255 / 8%), rgb(255 255 255 / 2%) 60%);
+  --eo-glass-nav: rgb(22 22 24 / 76%);
+  --eo-glass-nav-scrolled: rgb(22 22 24 / 90%);
+  --eo-glass-elevated: rgb(32 32 34 / 94%);
+  --eo-glass-button: rgb(255 255 255 / 6%);
+  --eo-glass-floating: rgb(36 36 38 / 72%);
+  --eo-shadow-soft: 0 16px 40px -24px rgb(0 0 0 / 70%);
+  --eo-shadow-elevated: 0 28px 64px -24px rgb(0 0 0 / 80%);
+  --eo-shadow-product: 0 60px 100px -35px rgb(0 0 0 / 90%), 0 0 80px -25px var(--eo-light);
+  --eo-glass-inner: inset 0 1px 0 var(--eo-highlight), inset 0 -1px 0 var(--eo-highlight-soft);
+  --eo-radius-nav: 20px;
+  --eo-radius-panel: 16px;
+  --eo-radius-card: 14px;
+  --eo-radius-button: 999px;
+  --eo-duration-fast: 180ms;
+  --eo-duration-surface: 320ms;
+  --eo-ease: cubic-bezier(.2, .8, .2, 1);
+  --eo-blur-nav: 22px;
+  --eo-blur-panel: 24px;
+  --eo-blur-float: 12px;
+  --eo-progress-gap: 10px;
+  --eo-progress-shadow: 0 1px 2px rgb(0 0 0 / 45%), 0 0 8px rgb(255 255 255 / 12%);
+  font-size: 16px;
+  padding-top: 12px;
+}
+
+.easyon-landing ::selection { background: var(--eo-selection); color: var(--eo-white); }
+.easyon-landing :where(button, a, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--eo-white);
+  outline-offset: 4px;
+}
+
+/* Reusable materials. The first declaration is the opaque, no-filter fallback. */
+.easyon-landing :is(.glass-surface, .glass-elevated, .glass-navigation, .glass-button, .glass-floating-card,
+  .ttl-nav-in, .ttl-prod-panel, .ttl-sheet, .ttl-device-bezel, .easyon-float-card,
+  .ttl-btn-lilac, .ttl-btn-glass, .ttl-chipfloat) {
+  --glass-fill: var(--eo-glass-fill);
+  --glass-blur: var(--eo-blur-float);
+  --glass-shadow: var(--eo-shadow-soft);
+  background: var(--eo-glass-solid);
+  border: 1px solid var(--eo-border-raised);
+  box-shadow: var(--eo-glass-inner), var(--glass-shadow);
+}
+.easyon-landing :is(.glass-navigation, .ttl-nav-in) {
+  --glass-fill: var(--eo-glass-nav);
+  --glass-blur: var(--eo-blur-nav);
+}
+.easyon-landing :is(.glass-elevated, .ttl-prod-panel, .ttl-sheet) {
+  --glass-fill: var(--eo-glass-elevated);
+  --glass-blur: var(--eo-blur-panel);
+  --glass-shadow: var(--eo-shadow-elevated);
+  border-radius: var(--eo-radius-panel);
+}
+.easyon-landing :is(.glass-button, .ttl-btn-lilac, .ttl-btn-glass) {
+  --glass-fill: var(--eo-glass-button);
+  --glass-blur: 8px;
+  --glass-shadow: var(--eo-shadow-soft);
+  color: var(--eo-text);
+  border-color: var(--eo-border-control);
+  border-radius: var(--eo-radius-button);
+}
+.easyon-landing :is(.glass-floating-card, .easyon-float-card, .ttl-chipfloat) {
+  --glass-fill: var(--eo-glass-floating);
+  --glass-shadow: var(--eo-shadow-elevated);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .easyon-landing :is(.glass-surface, .glass-elevated, .glass-navigation, .glass-button, .glass-floating-card,
+    .ttl-nav-in, .ttl-prod-panel, .ttl-sheet, .ttl-device-bezel, .easyon-float-card,
+    .ttl-btn-lilac, .ttl-btn-glass, .ttl-chipfloat) {
+    background: var(--eo-glass-sheen), var(--glass-fill);
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(100%);
+    backdrop-filter: blur(var(--glass-blur)) saturate(100%);
+  }
+}
+
+/* Navigation: the same sticky header, with a floating dark glass surface. */
+.easyon-landing .ttl-nav,
+.easyon-landing .ttl-nav[data-scrolled] {
+  top: 12px;
+  margin: 0 12px;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.easyon-landing .ttl-nav-in {
+  z-index: 1;
+  border-radius: var(--eo-radius-nav);
+  isolation: isolate;
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  transition: background-color var(--eo-duration-surface) var(--eo-ease), border-color var(--eo-duration-surface), box-shadow var(--eo-duration-surface);
+}
+/* Keep blur on a sibling paint layer: a filtered ancestor would restrict the
+   backdrop sampled by its dropdowns, leaving the hero lettering sharp behind them. */
+.easyon-landing .ttl-nav-in::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background: var(--eo-glass-solid);
+  transition: background-color var(--eo-duration-surface) var(--eo-ease);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .easyon-landing .ttl-nav-in::before {
+    background: var(--eo-glass-sheen), var(--glass-fill);
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(100%);
+    backdrop-filter: blur(var(--glass-blur)) saturate(100%);
+  }
+}
+.easyon-landing .ttl-nav[data-scrolled] .ttl-nav-in { --glass-fill: var(--eo-glass-nav-scrolled); border-color: var(--eo-border-active); }
+.easyon-landing .ttl-nav-link { color: var(--eo-text-on-glass); opacity: 1; }
+.easyon-landing .ttl-nav-link:hover,
+.easyon-landing .ttl-nav-link[aria-expanded="true"] { background: var(--eo-hover); color: var(--eo-white); }
+.easyon-landing .ttl-prod-item { transition: background-color var(--eo-duration-fast), color var(--eo-duration-fast); }
+.easyon-landing .ttl-prod-item:hover,
+.easyon-landing .ttl-sheet a:hover { background: var(--eo-hover); }
+.easyon-landing .ttl-prod-item + .ttl-prod-item { border-top: 1px solid var(--eo-border); }
+.easyon-landing .ttl-prod-ic { background: var(--eo-highlight-soft); color: var(--eo-silver); border: 1px solid var(--eo-border); }
+.easyon-landing .ttl-prod-item small { color: var(--eo-text-on-glass); }
+.easyon-landing .ttl-burger:hover { background: var(--eo-hover); }
+.easyon-landing .ttl-progress {
+  left: max(20px, calc((100% - 1200px) / 2 + 20px));
+  right: max(20px, calc((100% - 1200px) / 2 + 20px));
+  bottom: calc(-1 * var(--eo-progress-gap) - 2px);
+  height: 2px;
+  border-radius: var(--eo-radius-button);
+  background: linear-gradient(90deg, var(--eo-text-tertiary), var(--eo-silver));
+  box-shadow: var(--eo-progress-shadow);
+  opacity: .85;
+  pointer-events: none;
+}
+
+/* Monochrome lighting, confined to the space around the real product. */
+.easyon-landing .ttl-hero-glow {
+  background: radial-gradient(closest-side, var(--eo-light), transparent 76%);
+  opacity: .8;
+}
+.easyon-landing .ttl-hero-grid { opacity: .16; }
+.easyon-landing .ttl-hero-text { color: var(--eo-text-secondary); }
+.easyon-landing .ttl-gold { color: var(--eo-white); }
+.easyon-landing .ttl-device-bezel {
+  --glass-fill: var(--eo-glass-floating);
+  --glass-shadow: var(--eo-shadow-product);
+  border-color: var(--eo-border-active);
+  /* A reflective rim needs no large blur layer underneath an opaque screenshot. */
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.easyon-landing .easyon-float-card { border-radius: var(--eo-radius-card); }
+.easyon-landing .easyon-capture-caption { color: var(--eo-text-tertiary); }
+
+/* Primary actions remain opaque and highly contrasted. */
+.easyon-landing .ttl-btn { transition: transform .25s var(--eo-ease), background-color var(--eo-duration-fast), border-color var(--eo-duration-fast), box-shadow var(--eo-duration-surface); }
+.easyon-landing .ttl-btn-dark { background: var(--eo-primary); color: var(--eo-primary-ink); border: 1px solid var(--eo-border-active); }
+.easyon-landing .ttl-btn-dark:hover { background: var(--eo-primary-hover); box-shadow: 0 8px 24px -16px var(--eo-light); }
+.easyon-landing :is(.ttl-btn-lilac, .ttl-btn-glass):hover { --glass-fill: var(--eo-hover); border-color: var(--eo-border-control-hover); }
+.easyon-landing .ttl-link { color: var(--eo-text-secondary); }
+.easyon-landing .ttl-link:hover { color: var(--eo-white); }
+
+/* Reading and scene surfaces stay solid. No glass filters on whole sections. */
+.easyon-landing .ttl-feats { background: var(--eo-bg-secondary); }
+.easyon-landing .ttl-stage,
+.easyon-landing .ttl-feat-inline {
+  background: var(--eo-surface);
+  box-shadow: 0 0 0 1px var(--eo-border), var(--eo-shadow-elevated);
+}
+.easyon-landing .ttl-stage[data-scene="1"],
+.easyon-landing .ttl-feat[data-feat="1"] .ttl-feat-inline { background: var(--eo-bg); }
+.easyon-landing .ttl-rep-card { background: var(--eo-surface-elevated); border-color: var(--eo-border-raised); box-shadow: var(--eo-shadow-elevated); }
+.easyon-landing .ttl-rep-back { background: var(--eo-surface); box-shadow: none; }
+.easyon-landing .ttl-phone { background: linear-gradient(150deg, var(--eo-surface-interactive), var(--eo-bg) 60%); box-shadow: var(--eo-glass-inner), var(--eo-shadow-elevated); }
+.easyon-landing .ttl-bokeh {
+  background: radial-gradient(circle at 25% 30%, var(--eo-light) 0, transparent 28%), radial-gradient(circle at 80% 75%, var(--eo-light-faint), transparent 36%);
+}
+.easyon-landing .ttl-cov-calc { background: var(--eo-bg-secondary); border-color: var(--eo-border-raised); }
+.easyon-landing .ttl-cov-ic { background: var(--eo-surface); color: var(--eo-silver); }
+.easyon-landing .ttl-price { background: var(--eo-bg-secondary); }
+.easyon-landing .ttl-price-glow { background: radial-gradient(closest-side, var(--eo-light-faint), transparent); }
+.easyon-landing .ttl-price-list,
+.easyon-landing .ttl-price-list > li { border-color: var(--eo-border); }
+.easyon-landing .ttl-faq-list button:hover { color: var(--eo-white); }
+.easyon-landing .ttl-faq-list button:focus-visible { outline-offset: 0; }
+
+/* CTA and operating card: calm, solid graphite with a localized silver light. */
+.easyon-landing .ttl-cta {
+  background: linear-gradient(120deg, var(--eo-surface-elevated), var(--eo-surface) 55%, var(--eo-bg-secondary));
+  border: 1px solid var(--eo-border-raised);
+  box-shadow: inset 0 1px 0 var(--eo-highlight-soft), var(--eo-shadow-soft);
+}
+.easyon-landing .ttl-blob-a { background: var(--eo-glow-a); opacity: .5; }
+.easyon-landing .ttl-blob-b { background: var(--eo-glow-b); opacity: .45; }
+.easyon-landing .ttl-blob-c { background: var(--eo-light); }
+.easyon-landing .ttl-grain { opacity: .06; }
+.easyon-landing .ttl-cta-in > p { color: var(--eo-text-secondary); }
+.easyon-landing .ttl-op { background: var(--eo-bg-secondary); border: 1px solid var(--eo-border-raised); box-shadow: inset 0 1px 0 var(--eo-highlight-soft); }
+.easyon-landing .ttl-link-arrow { text-decoration-color: var(--eo-border-active); }
+.easyon-landing .ttl-foot { background: var(--eo-bg); }
+.easyon-footer-wordmark {
+  display: block;
+  width: clamp(236px, 56.25vw, 828px);
+  max-width: calc(100% - 32px);
+  height: auto;
+  overflow: visible;
+  stroke: var(--eo-border-active);
+  stroke-width: 1px;
+}
+
+@media (max-width: 900px) {
+  .easyon-landing .ttl-nav-in { padding: 0 16px; gap: 16px; }
+  .easyon-landing .easyon-logo { width: 100px; }
+  /* Fewer sampling pixels on mobile; no page-sized backdrop layers. */
+  .ttl-root.easyon-landing { --eo-blur-nav: 14px; --eo-blur-panel: 16px; --eo-blur-float: 8px; }
+}
+@media (max-width: 380px) {
+  .ttl-root.easyon-landing { padding-top: 8px; }
+  .easyon-landing .ttl-nav { top: 8px; margin: 0 8px; }
+  .easyon-landing .ttl-nav-in { padding: 0 12px; gap: 8px; }
+  .easyon-landing .easyon-logo { width: 80px; }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .easyon-landing :is(.glass-surface, .glass-elevated, .glass-navigation, .glass-button, .glass-floating-card,
+    .ttl-nav-in, .ttl-prod-panel, .ttl-sheet, .ttl-device-bezel, .easyon-float-card,
+    .ttl-btn-lilac, .ttl-btn-glass, .ttl-chipfloat),
+  .easyon-landing .ttl-nav-in::before {
+    background: var(--eo-glass-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-color: var(--eo-border-active);
+  }
+}
+@media (forced-colors: active) {
+  .easyon-landing :is(.ttl-nav-in, .ttl-prod-panel, .ttl-sheet, .ttl-btn, .ttl-device-bezel, .easyon-float-card),
+  .easyon-landing .ttl-nav-in::before {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

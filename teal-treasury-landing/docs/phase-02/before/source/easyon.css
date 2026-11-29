@@ -1,0 +1,35 @@
+/* Only product imagery and official wordmarks. The template owns layout and motion. */
+.easyon-logo{display:block;width:113px;height:32px;object-fit:contain}
+.easyon-landing .ttl-brand > span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.easyon-dashboard{display:block;height:600px;overflow:hidden;border-radius:13px;background:#f0f0f5}
+.easyon-dashboard img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.easyon-capture-caption{text-align:center;margin:26px 24px 0!important}
+.easyon-float-card{padding:8px;overflow:hidden}
+.easyon-float-card img{display:block;width:100%;height:154px;object-fit:cover;object-position:left top;border-radius:7px}
+.easyon-sales-scene{position:relative;width:min(400px,100%);height:340px}
+.easyon-sales-scene img{position:absolute;display:block;width:76%;border-radius:14px;box-shadow:0 24px 50px -30px rgba(16,41,45,.35);border:1px solid var(--ttl-rule)}
+.easyon-scene-back{top:0;right:0;transform:rotate(4deg)}
+.easyon-scene-front{bottom:0;left:0;transform:rotate(-3deg)}
+.ttl-stage-layer[data-on] .easyon-scene-front{animation:ttl-in .8s cubic-bezier(.2,.8,.2,1)}
+.easyon-scene-note{position:absolute;bottom:16px;left:10px;right:10px;text-align:center;font-size:11px;color:var(--ttl-muted)}
+.easyon-photo-phone .ttl-phone-screen{padding:0;background:#f0f0f5}
+.easyon-photo-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.easyon-journey-card img{display:block;width:100%;height:auto;margin:14px 0;border:1px solid var(--ttl-rule);border-radius:8px}
+.easyon-journey-card .ttl-rep-head{font-size:14px}
+.easyon-context-copy{justify-content:center;gap:24px}
+.easyon-context-copy .ttl-h2{font-size:clamp(28px,3vw,40px)}
+.easyon-context-copy > p{max-width:440px;color:var(--ttl-muted)}
+.easyon-context-shot{display:block;width:100%;max-width:440px;align-self:center;height:auto;border-radius:14px;border:1px solid var(--ttl-rule)}
+.easyon-resource-shot{display:block;width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.ttl-res-card:hover .easyon-resource-shot{transform:scale(1.06)}
+@media(max-width:720px){
+  .easyon-dashboard{height:600px}
+  .easyon-float-card img{height:154px}
+  .easyon-sales-scene{height:300px}
+}
+@media(max-width:380px){
+  .easyon-landing .ttl-nav-in{gap:8px;padding:0 16px}
+  .easyon-landing .easyon-logo{width:86px;height:auto}
+  .easyon-landing .ttl-nav-end{gap:4px}
+  .easyon-landing .ttl-btn-sm{padding:0 12px}
+}

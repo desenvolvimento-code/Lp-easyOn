@@ -1,0 +1,20 @@
+/* Only product imagery and official wordmarks. The template owns layout and motion. */
+.easyon-logo{display:block;width:113px;height:auto;filter:invert(1)}
+.easyon-landing .ttl-brand > span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.easyon-dashboard{display:block;height:600px;overflow:hidden;border-radius:13px;background:#f0f0f5}
+.easyon-dashboard img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.easyon-capture-caption{text-align:center;margin:26px 24px 0!important}
+.easyon-photo-phone .ttl-phone-screen{padding:0;background:#f0f0f5}
+.easyon-photo-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.easyon-context-copy{justify-content:center;gap:24px}
+.easyon-context-copy .ttl-h2{font-size:clamp(28px,3vw,40px)}
+.easyon-context-copy > p{max-width:440px;color:var(--ttl-muted)}
+@media(max-width:720px){
+  .easyon-dashboard{height:600px}
+}
+@media(max-width:380px){
+  .easyon-landing .ttl-nav-in{gap:8px;padding:0 16px}
+  .easyon-landing .easyon-logo{width:86px;height:auto}
+  .easyon-landing .ttl-nav-end{gap:4px}
+  .easyon-landing .ttl-btn-sm{padding:0 12px}
+}

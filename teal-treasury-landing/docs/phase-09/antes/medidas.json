@@ -1,0 +1,6633 @@
+{
+  "320": {
+    "screen": [
+      320,
+      320,
+      11867
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          8,
+          8,
+          304,
+          64
+        ],
+        "scrollWidth": 302,
+        "clientWidth": 302
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          20,
+          680,
+          280,
+          48
+        ],
+        "scrollWidth": 278,
+        "clientWidth": 278
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          144,
+          320,
+          421
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          609,
+          320,
+          922
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1594,
+          320,
+          779
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          2373,
+          320,
+          2452
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          29,
+          2542,
+          261,
+          403
+        ],
+        "scrollWidth": 272,
+        "clientWidth": 272
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          29,
+          3277,
+          261,
+          403
+        ],
+        "scrollWidth": 272,
+        "clientWidth": 272
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          29,
+          4039,
+          261,
+          403
+        ],
+        "scrollWidth": 272,
+        "clientWidth": 272
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4825,
+          320,
+          1730
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          6050,
+          226,
+          398
+        ],
+        "scrollWidth": 224,
+        "clientWidth": 224
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          6556,
+          320,
+          937
+        ],
+        "scrollWidth": 384,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          7492,
+          320,
+          949
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          38,
+          8566,
+          245,
+          363
+        ],
+        "scrollWidth": 400,
+        "clientWidth": 270
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          9853,
+          272,
+          1093
+        ],
+        "scrollWidth": 272,
+        "clientWidth": 272
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          10259,
+          242,
+          130
+        ],
+        "scrollWidth": 240,
+        "clientWidth": 240
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          10692,
+          242,
+          130
+        ],
+        "scrollWidth": 240,
+        "clientWidth": 240
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          11030,
+          320,
+          837
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          11795,
+          320,
+          72
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          21,
+          28,
+          80,
+          25
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          120,
+          22,
+          135,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          259,
+          20,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          48,
+          4102,
+          224,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          53,
+          4132,
+          215,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          58,
+          4163,
+          205,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          62,
+          4194,
+          195,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          67,
+          4225,
+          186,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          48,
+          4359,
+          42,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          94,
+          4359,
+          42,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          139,
+          4359,
+          42,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          185,
+          4359,
+          42,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          230,
+          4359,
+          42,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          6002,
+          226,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          65,
+          6164,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          129,
+          6164,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          192,
+          6164,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          7305,
+          272,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          64,
+          8810,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          49,
+          9638,
+          240,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10406,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          121,
+          10406,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          201,
+          10406,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10839,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          121,
+          10839,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          201,
+          10839,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          11111,
+          272,
+          25
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          11194,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          11222,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          172,
+          11194,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          172,
+          11222,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          172,
+          11250,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          24,
+          11328,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          24,
+          11356,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          172,
+          11328,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          172,
+          11356,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          172,
+          11385,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          24,
+          11463,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          24,
+          11491,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          11594,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "360": {
+    "screen": [
+      360,
+      360,
+      11417
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          8,
+          8,
+          344,
+          64
+        ],
+        "scrollWidth": 342,
+        "clientWidth": 342
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          20,
+          720,
+          320,
+          48
+        ],
+        "scrollWidth": 318,
+        "clientWidth": 318
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          144,
+          360,
+          379
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          567,
+          360,
+          924
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1554,
+          360,
+          751
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          2305,
+          360,
+          2375
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          30,
+          2473,
+          300,
+          403
+        ],
+        "scrollWidth": 312,
+        "clientWidth": 312
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          30,
+          3183,
+          300,
+          403
+        ],
+        "scrollWidth": 312,
+        "clientWidth": 312
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          30,
+          3893,
+          300,
+          403
+        ],
+        "scrollWidth": 312,
+        "clientWidth": 312
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4680,
+          360,
+          1661
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          5849,
+          266,
+          385
+        ],
+        "scrollWidth": 264,
+        "clientWidth": 264
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          6341,
+          360,
+          917
+        ],
+        "scrollWidth": 432,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          7257,
+          360,
+          903
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          40,
+          8280,
+          281,
+          324
+        ],
+        "scrollWidth": 400,
+        "clientWidth": 310
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          9477,
+          312,
+          1037
+        ],
+        "scrollWidth": 312,
+        "clientWidth": 312
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9810,
+          282,
+          151
+        ],
+        "scrollWidth": 280,
+        "clientWidth": 280
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          10238,
+          282,
+          151
+        ],
+        "scrollWidth": 280,
+        "clientWidth": 280
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          10597,
+          360,
+          820
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          11345,
+          360,
+          72
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          21,
+          28,
+          80,
+          25
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          160,
+          22,
+          135,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          299,
+          20,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          50,
+          3956,
+          260,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          55,
+          3987,
+          250,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          60,
+          4017,
+          240,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          65,
+          4048,
+          231,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          69,
+          4079,
+          221,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          50,
+          4213,
+          49,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          103,
+          4213,
+          49,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          156,
+          4213,
+          49,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          208,
+          4213,
+          49,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          261,
+          4213,
+          49,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          5801,
+          266,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          65,
+          5962,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          142,
+          5962,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          219,
+          5962,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          7070,
+          312,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          66,
+          8477,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          49,
+          9262,
+          262,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          9978,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          135,
+          9978,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          227,
+          9978,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10407,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          135,
+          10407,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          227,
+          10407,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          10678,
+          312,
+          25
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          10761,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          10790,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          192,
+          10761,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          192,
+          10790,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          192,
+          10818,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          24,
+          10896,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          24,
+          10924,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          192,
+          10896,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          192,
+          10924,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          192,
+          10952,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          24,
+          11031,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          24,
+          11059,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          11162,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "375": {
+    "screen": [
+      375,
+      375,
+      11350
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          8,
+          8,
+          359,
+          64
+        ],
+        "scrollWidth": 357,
+        "clientWidth": 357
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          24,
+          752,
+          328,
+          48
+        ],
+        "scrollWidth": 326,
+        "clientWidth": 326
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          144,
+          375,
+          379
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          567,
+          375,
+          924
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1554,
+          375,
+          751
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          2305,
+          375,
+          2350
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          2473,
+          314,
+          403
+        ],
+        "scrollWidth": 327,
+        "clientWidth": 327
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          3183,
+          314,
+          403
+        ],
+        "scrollWidth": 327,
+        "clientWidth": 327
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          3893,
+          314,
+          403
+        ],
+        "scrollWidth": 327,
+        "clientWidth": 327
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4655,
+          375,
+          1651
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          5824,
+          281,
+          375
+        ],
+        "scrollWidth": 279,
+        "clientWidth": 279
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          6306,
+          375,
+          917
+        ],
+        "scrollWidth": 450,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          7222,
+          375,
+          879
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          40,
+          8221,
+          294,
+          324
+        ],
+        "scrollWidth": 405,
+        "clientWidth": 325
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          9418,
+          327,
+          1027
+        ],
+        "scrollWidth": 327,
+        "clientWidth": 327
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9726,
+          297,
+          159
+        ],
+        "scrollWidth": 295,
+        "clientWidth": 295
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          10163,
+          297,
+          159
+        ],
+        "scrollWidth": 295,
+        "clientWidth": 295
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          10530,
+          375,
+          820
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          11278,
+          375,
+          72
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          21,
+          28,
+          80,
+          25
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          175,
+          22,
+          135,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          314,
+          20,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          51,
+          3956,
+          273,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          56,
+          3987,
+          263,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          61,
+          4017,
+          254,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          66,
+          4048,
+          244,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          70,
+          4079,
+          234,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          51,
+          4213,
+          51,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          106,
+          4213,
+          51,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          162,
+          4213,
+          51,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          217,
+          4213,
+          51,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          272,
+          4213,
+          51,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          5776,
+          281,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          65,
+          5937,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          147,
+          5937,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          229,
+          5937,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          7035,
+          327,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          66,
+          8408,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          49,
+          9204,
+          277,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          9902,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          140,
+          9902,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          237,
+          9902,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10339,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          140,
+          10339,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          237,
+          10339,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          10611,
+          327,
+          25
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          10694,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          10722,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          200,
+          10694,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          200,
+          10722,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          200,
+          10750,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          24,
+          10828,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          24,
+          10857,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          200,
+          10828,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          200,
+          10857,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          200,
+          10885,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          24,
+          10963,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          24,
+          10991,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          11094,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "390": {
+    "screen": [
+      390,
+      390,
+      11168
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          12,
+          12,
+          366,
+          64
+        ],
+        "scrollWidth": 364,
+        "clientWidth": 364
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          31,
+          784,
+          328,
+          48
+        ],
+        "scrollWidth": 326,
+        "clientWidth": 326
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          148,
+          390,
+          311
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          503,
+          390,
+          924
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1471,
+          390,
+          751
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          2222,
+          390,
+          2350
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          2391,
+          328,
+          403
+        ],
+        "scrollWidth": 342,
+        "clientWidth": 342
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          3101,
+          328,
+          403
+        ],
+        "scrollWidth": 342,
+        "clientWidth": 342
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          3811,
+          328,
+          403
+        ],
+        "scrollWidth": 342,
+        "clientWidth": 342
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4573,
+          390,
+          1658
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          5742,
+          296,
+          382
+        ],
+        "scrollWidth": 294,
+        "clientWidth": 294
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          6230,
+          390,
+          829
+        ],
+        "scrollWidth": 468,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          7059,
+          390,
+          856
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          41,
+          8035,
+          308,
+          324
+        ],
+        "scrollWidth": 420,
+        "clientWidth": 340
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          9232,
+          342,
+          1026
+        ],
+        "scrollWidth": 342,
+        "clientWidth": 342
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9539,
+          312,
+          167
+        ],
+        "scrollWidth": 310,
+        "clientWidth": 310
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9984,
+          312,
+          167
+        ],
+        "scrollWidth": 310,
+        "clientWidth": 310
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          10342,
+          390,
+          826
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          11096,
+          390,
+          72
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          29,
+          28,
+          100,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          170,
+          26,
+          143,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          321,
+          24,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          52,
+          3874,
+          286,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          57,
+          3904,
+          276,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          62,
+          3935,
+          267,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          66,
+          3966,
+          257,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          71,
+          3997,
+          248,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          52,
+          4131,
+          54,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          110,
+          4131,
+          54,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          168,
+          4131,
+          54,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          226,
+          4131,
+          54,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          284,
+          4131,
+          54,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          5693,
+          296,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          65,
+          5855,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          152,
+          5855,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          239,
+          5855,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          6871,
+          342,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          67,
+          8221,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          49,
+          9017,
+          292,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          9724,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          145,
+          9724,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          247,
+          9724,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10168,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          145,
+          10168,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          247,
+          10168,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          10423,
+          342,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          10512,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          10540,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          207,
+          10512,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          207,
+          10540,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          207,
+          10568,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          24,
+          10647,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          24,
+          10675,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          207,
+          10647,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          207,
+          10675,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          207,
+          10703,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          24,
+          10781,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          24,
+          10809,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          10912,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "414": {
+    "screen": [
+      414,
+      414,
+      11050
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          12,
+          12,
+          390,
+          64
+        ],
+        "scrollWidth": 388,
+        "clientWidth": 388
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          43,
+          836,
+          328,
+          48
+        ],
+        "scrollWidth": 326,
+        "clientWidth": 326
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          148,
+          414,
+          311
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          503,
+          414,
+          924
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1471,
+          414,
+          722
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          2194,
+          414,
+          2301
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          2362,
+          351,
+          403
+        ],
+        "scrollWidth": 366,
+        "clientWidth": 366
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          3047,
+          351,
+          403
+        ],
+        "scrollWidth": 366,
+        "clientWidth": 366
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          31,
+          3733,
+          351,
+          403
+        ],
+        "scrollWidth": 366,
+        "clientWidth": 366
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4494,
+          414,
+          1633
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          5645,
+          320,
+          375
+        ],
+        "scrollWidth": 318,
+        "clientWidth": 318
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          6128,
+          414,
+          829
+        ],
+        "scrollWidth": 497,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          6956,
+          414,
+          833
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          42,
+          7909,
+          329,
+          324
+        ],
+        "scrollWidth": 444,
+        "clientWidth": 364
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          9106,
+          366,
+          1052
+        ],
+        "scrollWidth": 366,
+        "clientWidth": 366
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9414,
+          336,
+          180
+        ],
+        "scrollWidth": 334,
+        "clientWidth": 334
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9871,
+          336,
+          180
+        ],
+        "scrollWidth": 334,
+        "clientWidth": 334
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          10242,
+          414,
+          808
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          10978,
+          414,
+          72
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          29,
+          28,
+          100,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          194,
+          26,
+          143,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          345,
+          24,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          53,
+          3795,
+          307,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          58,
+          3826,
+          297,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          63,
+          3857,
+          287,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          69,
+          3888,
+          277,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          74,
+          3918,
+          267,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          53,
+          4053,
+          58,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          116,
+          4053,
+          58,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          178,
+          4053,
+          58,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          240,
+          4053,
+          58,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          302,
+          4053,
+          58,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          5597,
+          320,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          66,
+          5742,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          160,
+          5742,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          255,
+          5742,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          6769,
+          366,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          68,
+          8095,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          49,
+          8891,
+          316,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          9611,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          153,
+          9611,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          263,
+          9611,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10068,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          153,
+          10068,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          263,
+          10068,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          10323,
+          366,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          10412,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          10440,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          219,
+          10412,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          219,
+          10440,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          219,
+          10468,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          24,
+          10546,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          24,
+          10574,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          219,
+          10546,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          219,
+          10574,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          219,
+          10603,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          24,
+          10681,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          24,
+          10709,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          10812,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "430": {
+    "screen": [
+      430,
+      430,
+      11054
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          12,
+          12,
+          406,
+          64
+        ],
+        "scrollWidth": 404,
+        "clientWidth": 404
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          51,
+          872,
+          328,
+          48
+        ],
+        "scrollWidth": 326,
+        "clientWidth": 326
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          148,
+          430,
+          311
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          503,
+          430,
+          924
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1471,
+          430,
+          722
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          2194,
+          430,
+          2301
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          32,
+          2362,
+          367,
+          403
+        ],
+        "scrollWidth": 382,
+        "clientWidth": 382
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          32,
+          3047,
+          367,
+          403
+        ],
+        "scrollWidth": 382,
+        "clientWidth": 382
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          32,
+          3733,
+          367,
+          403
+        ],
+        "scrollWidth": 382,
+        "clientWidth": 382
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4494,
+          430,
+          1641
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          5645,
+          336,
+          383
+        ],
+        "scrollWidth": 334,
+        "clientWidth": 334
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          6136,
+          430,
+          806
+        ],
+        "scrollWidth": 516,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          6942,
+          430,
+          833
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          43,
+          7894,
+          344,
+          324
+        ],
+        "scrollWidth": 460,
+        "clientWidth": 380
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          9091,
+          382,
+          1069
+        ],
+        "scrollWidth": 382,
+        "clientWidth": 382
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9399,
+          352,
+          189
+        ],
+        "scrollWidth": 350,
+        "clientWidth": 350
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          9865,
+          352,
+          189
+        ],
+        "scrollWidth": 350,
+        "clientWidth": 350
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          10244,
+          430,
+          810
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          10981,
+          430,
+          73
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          29,
+          28,
+          100,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          210,
+          26,
+          143,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          361,
+          24,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          54,
+          3795,
+          321,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          60,
+          3826,
+          311,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          65,
+          3857,
+          300,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          70,
+          3888,
+          290,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          75,
+          3918,
+          279,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          54,
+          4053,
+          61,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          119,
+          4053,
+          61,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          184,
+          4053,
+          61,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          249,
+          4053,
+          61,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          314,
+          4053,
+          61,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          5597,
+          336,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          67,
+          5743,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          166,
+          5743,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          265,
+          5743,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          6754,
+          382,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          69,
+          8081,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          49,
+          8877,
+          332,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          9605,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          158,
+          9605,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          274,
+          9605,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          10071,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          158,
+          10071,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          274,
+          10071,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          10325,
+          382,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          10414,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          10442,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          227,
+          10414,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          227,
+          10442,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          227,
+          10471,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          24,
+          10549,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          24,
+          10577,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          227,
+          10549,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          227,
+          10577,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          227,
+          10605,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          24,
+          10683,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          24,
+          10712,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          10815,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "768": {
+    "screen": [
+      768,
+      768,
+      10416
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          12,
+          12,
+          744,
+          64
+        ],
+        "scrollWidth": 742,
+        "clientWidth": 742
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          92,
+          954,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          148,
+          768,
+          257
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          469,
+          768,
+          799
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1312,
+          768,
+          466
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1778,
+          768,
+          2276
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          38,
+          1947,
+          691,
+          403
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 720
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          38,
+          2632,
+          691,
+          403
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 720
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          38,
+          3317,
+          691,
+          403
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 720
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4054,
+          768,
+          1373
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          4902,
+          674,
+          418
+        ],
+        "scrollWidth": 672,
+        "clientWidth": 672
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          5427,
+          768,
+          679
+        ],
+        "scrollWidth": 922,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          6106,
+          768,
+          817
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          60,
+          7043,
+          648,
+          324
+        ],
+        "scrollWidth": 798,
+        "clientWidth": 718
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          8267,
+          720,
+          1339
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 720
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          41,
+          8583,
+          686,
+          327
+        ],
+        "scrollWidth": 684,
+        "clientWidth": 684
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          41,
+          9174,
+          686,
+          327
+        ],
+        "scrollWidth": 684,
+        "clientWidth": 684
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          9690,
+          768,
+          726
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          10285,
+          768,
+          131
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          29,
+          28,
+          100,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          548,
+          26,
+          143,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          699,
+          24,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          180,
+          3380,
+          409,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          189,
+          3411,
+          390,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          198,
+          3441,
+          371,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          208,
+          3472,
+          352,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          217,
+          3503,
+          333,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          180,
+          3637,
+          79,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          262,
+          3637,
+          79,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          345,
+          3637,
+          79,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          427,
+          3637,
+          79,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          510,
+          3637,
+          79,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          4854,
+          674,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          76,
+          5000,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          282,
+          5000,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          487,
+          5000,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          5936,
+          720,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          104,
+          7257,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          57,
+          8044,
+          500,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          44,
+          8928,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          271,
+          8928,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          499,
+          8928,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          44,
+          9518,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          271,
+          9518,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          499,
+          9518,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          9771,
+          720,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          9860,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          9888,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          272,
+          9860,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          272,
+          9888,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          272,
+          9916,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          520,
+          9860,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          520,
+          9888,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          24,
+          9994,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          24,
+          10023,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          24,
+          10051,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          272,
+          9994,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          272,
+          10023,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          10154,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "820": {
+    "screen": [
+      820,
+      820,
+      10455
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          12,
+          12,
+          796,
+          64
+        ],
+        "scrollWidth": 794,
+        "clientWidth": 794
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          118,
+          1110,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          148,
+          820,
+          265
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          477,
+          820,
+          799
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1319,
+          820,
+          468
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1787,
+          820,
+          2276
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          39,
+          1956,
+          741,
+          403
+        ],
+        "scrollWidth": 772,
+        "clientWidth": 772
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          39,
+          2641,
+          741,
+          403
+        ],
+        "scrollWidth": 772,
+        "clientWidth": 772
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          39,
+          3326,
+          741,
+          403
+        ],
+        "scrollWidth": 772,
+        "clientWidth": 772
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4063,
+          820,
+          1378
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          47,
+          4916,
+          726,
+          418
+        ],
+        "scrollWidth": 724,
+        "clientWidth": 724
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          5441,
+          820,
+          682
+        ],
+        "scrollWidth": 984,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          6123,
+          820,
+          822
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          63,
+          7065,
+          695,
+          324
+        ],
+        "scrollWidth": 850,
+        "clientWidth": 770
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          8289,
+          772,
+          1347
+        ],
+        "scrollWidth": 772,
+        "clientWidth": 772
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          42,
+          8611,
+          736,
+          327
+        ],
+        "scrollWidth": 734,
+        "clientWidth": 734
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          42,
+          9203,
+          736,
+          327
+        ],
+        "scrollWidth": 734,
+        "clientWidth": 734
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          9720,
+          820,
+          735
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          10315,
+          820,
+          140
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          29,
+          28,
+          100,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          600,
+          26,
+          143,
+          36
+        ]
+      ],
+      [
+        "Abrir menu",
+        [
+          751,
+          24,
+          40,
+          40
+        ]
+      ],
+      [
+        "Início de sessão12.0010",
+        [
+          206,
+          3389,
+          409,
+          27
+        ]
+      ],
+      [
+        "Produto6.2200",
+        [
+          215,
+          3420,
+          390,
+          27
+        ]
+      ],
+      [
+        "Carrinho1.3860",
+        [
+          225,
+          3450,
+          371,
+          27
+        ]
+      ],
+      [
+        "Checkout6530",
+        [
+          234,
+          3481,
+          351,
+          27
+        ]
+      ],
+      [
+        "Compra4430",
+        [
+          244,
+          3512,
+          332,
+          27
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          206,
+          3646,
+          79,
+          25
+        ]
+      ],
+      [
+        "Produto",
+        [
+          288,
+          3646,
+          79,
+          25
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          371,
+          3646,
+          79,
+          25
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          453,
+          3646,
+          79,
+          25
+        ]
+      ],
+      [
+        "Compra",
+        [
+          536,
+          3646,
+          79,
+          25
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          47,
+          4868,
+          726,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          76,
+          5014,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          299,
+          5014,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          522,
+          5014,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          24,
+          5953,
+          772,
+          22
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          107,
+          7281,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          57,
+          8066,
+          500,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          45,
+          8955,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          289,
+          8955,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          533,
+          8955,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          45,
+          9548,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          289,
+          9548,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          533,
+          9548,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          24,
+          9801,
+          772,
+          31
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          24,
+          9891,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          24,
+          9919,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          289,
+          9891,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          289,
+          9919,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          289,
+          9947,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          555,
+          9891,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          555,
+          9919,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          24,
+          10025,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          24,
+          10053,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          24,
+          10081,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          289,
+          10025,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          289,
+          10053,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          24,
+          10185,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "371 pedidos faturados no exemplo. O pedido demonstrativo passou de em processamento a fatu",
+        722,
+        1
+      ],
+      [
+        "19/11: R$ 316,80. 20/11: R$ 329,40. 21/11: R$ 326,10. 22/11: R$ 341,50. 23/11: R$ 350,20. ",
+        1133,
+        1
+      ],
+      [
+        "Todos os pedidos do período. 85% de cobertura. 344 identificados no GA4 e 59 sem correspon",
+        717,
+        1
+      ],
+      [
+        "Grupos de primeira compra, recorrentes, VIP e reativação.",
+        304,
+        1
+      ],
+      [
+        "Saldos por filial e filtros para localizar rupturas de estoque.",
+        309,
+        1
+      ]
+    ],
+    "errors": []
+  },
+  "1280": {
+    "screen": [
+      1280,
+      1280,
+      9076
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          40,
+          7590,
+          1200,
+          64
+        ],
+        "scrollWidth": 1198,
+        "clientWidth": 1198
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          348,
+          8308,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          40,
+          148,
+          1200,
+          331
+        ],
+        "scrollWidth": 1200,
+        "clientWidth": 1200
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          100,
+          543,
+          1080,
+          622
+        ],
+        "scrollWidth": 1108,
+        "clientWidth": 1080
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1209,
+          1280,
+          591
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1799,
+          1280,
+          2020
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3820,
+          1280,
+          1080
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          606,
+          4328,
+          577,
+          418
+        ],
+        "scrollWidth": 575,
+        "clientWidth": 575
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4899,
+          1280,
+          808
+        ],
+        "scrollWidth": 1536,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5708,
+          1280,
+          879
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          64,
+          6627,
+          1152,
+          360
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1150
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          64,
+          7625,
+          1152,
+          707
+        ],
+        "scrollWidth": 1152,
+        "clientWidth": 1152
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          64,
+          7754,
+          585,
+          578
+        ],
+        "scrollWidth": 583,
+        "clientWidth": 583
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          92,
+          7926,
+          529,
+          283
+        ],
+        "scrollWidth": 527,
+        "clientWidth": 527
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          665,
+          7754,
+          551,
+          578
+        ],
+        "scrollWidth": 549,
+        "clientWidth": 549
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          692,
+          7926,
+          496,
+          283
+        ],
+        "scrollWidth": 494,
+        "clientWidth": 494
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8452,
+          1280,
+          624
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          8857,
+          1280,
+          219
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          65,
+          7604,
+          113,
+          35
+        ]
+      ],
+      [
+        "Plataforma",
+        [
+          206,
+          7603,
+          104,
+          38
+        ]
+      ],
+      [
+        "Benefícios",
+        [
+          316,
+          7603,
+          82,
+          38
+        ]
+      ],
+      [
+        "Por dentro",
+        [
+          404,
+          7603,
+          86,
+          38
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          939,
+          7603,
+          125,
+          38
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          1072,
+          7604,
+          143,
+          36
+        ]
+      ],
+      [
+        "Início de sessão12.00112.001",
+        [
+          154,
+          3255,
+          426,
+          31
+        ]
+      ],
+      [
+        "Produto6.2206.220",
+        [
+          162,
+          3292,
+          410,
+          31
+        ]
+      ],
+      [
+        "Carrinho1.3861.386",
+        [
+          170,
+          3329,
+          394,
+          31
+        ]
+      ],
+      [
+        "Checkout653653",
+        [
+          178,
+          3366,
+          377,
+          31
+        ]
+      ],
+      [
+        "Compra443443",
+        [
+          186,
+          3403,
+          361,
+          31
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          154,
+          3573,
+          82,
+          26
+        ]
+      ],
+      [
+        "Produto",
+        [
+          240,
+          3573,
+          82,
+          26
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          326,
+          3573,
+          82,
+          26
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          412,
+          3573,
+          82,
+          26
+        ]
+      ],
+      [
+        "Compra",
+        [
+          498,
+          3573,
+          82,
+          26
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          97,
+          4655,
+          461,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          635,
+          4426,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          809,
+          4426,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          982,
+          4426,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          304,
+          5502,
+          820,
+          22
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          113,
+          7333,
+          500,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          95,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          270,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          445,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          695,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          859,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1023,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          64,
+          8533,
+          213,
+          35
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          301,
+          8567,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          301,
+          8595,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          489,
+          8567,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          489,
+          8595,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          489,
+          8623,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          677,
+          8567,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          677,
+          8595,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          864,
+          8567,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          864,
+          8595,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          864,
+          8623,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          1052,
+          8567,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          1052,
+          8595,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          64,
+          8727,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "1440": {
+    "screen": [
+      1440,
+      1440,
+      9333
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          120,
+          7763,
+          1200,
+          64
+        ],
+        "scrollWidth": 1198,
+        "clientWidth": 1198
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          428,
+          8581,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          120,
+          148,
+          1200,
+          331
+        ],
+        "scrollWidth": 1200,
+        "clientWidth": 1200
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          180,
+          543,
+          1080,
+          622
+        ],
+        "scrollWidth": 1108,
+        "clientWidth": 1080
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1209,
+          1440,
+          591
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1799,
+          1440,
+          2236
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4036,
+          1440,
+          1080
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          686,
+          4544,
+          577,
+          418
+        ],
+        "scrollWidth": 575,
+        "clientWidth": 575
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          5115,
+          1440,
+          808
+        ],
+        "scrollWidth": 1728,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5924,
+          1440,
+          879
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          144,
+          6843,
+          1152,
+          360
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1150
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          144,
+          7841,
+          1152,
+          721
+        ],
+        "scrollWidth": 1152,
+        "clientWidth": 1152
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          144,
+          7980,
+          585,
+          582
+        ],
+        "scrollWidth": 583,
+        "clientWidth": 583
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          173,
+          8156,
+          527,
+          282
+        ],
+        "scrollWidth": 525,
+        "clientWidth": 525
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          745,
+          7980,
+          551,
+          582
+        ],
+        "scrollWidth": 549,
+        "clientWidth": 549
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          774,
+          8156,
+          493,
+          282
+        ],
+        "scrollWidth": 491,
+        "clientWidth": 491
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8682,
+          1440,
+          651
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9087,
+          1440,
+          246
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          145,
+          7777,
+          113,
+          35
+        ]
+      ],
+      [
+        "Plataforma",
+        [
+          286,
+          7776,
+          104,
+          38
+        ]
+      ],
+      [
+        "Benefícios",
+        [
+          396,
+          7776,
+          82,
+          38
+        ]
+      ],
+      [
+        "Por dentro",
+        [
+          484,
+          7776,
+          86,
+          38
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          1019,
+          7776,
+          125,
+          38
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          1152,
+          7777,
+          143,
+          36
+        ]
+      ],
+      [
+        "Início de sessão12.00112.001",
+        [
+          234,
+          3471,
+          426,
+          31
+        ]
+      ],
+      [
+        "Produto6.2206.220",
+        [
+          242,
+          3508,
+          410,
+          31
+        ]
+      ],
+      [
+        "Carrinho1.3861.386",
+        [
+          250,
+          3545,
+          394,
+          31
+        ]
+      ],
+      [
+        "Checkout653653",
+        [
+          258,
+          3582,
+          377,
+          31
+        ]
+      ],
+      [
+        "Compra443443",
+        [
+          266,
+          3619,
+          361,
+          31
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          234,
+          3789,
+          82,
+          26
+        ]
+      ],
+      [
+        "Produto",
+        [
+          320,
+          3789,
+          82,
+          26
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          406,
+          3789,
+          82,
+          26
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          492,
+          3789,
+          82,
+          26
+        ]
+      ],
+      [
+        "Compra",
+        [
+          578,
+          3789,
+          82,
+          26
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          177,
+          4872,
+          461,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          715,
+          4642,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          889,
+          4642,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1062,
+          4642,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          384,
+          5718,
+          820,
+          22
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          193,
+          7549,
+          500,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          176,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          350,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          524,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          777,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          940,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1103,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          144,
+          8763,
+          213,
+          35
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          381,
+          8797,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          381,
+          8825,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          569,
+          8797,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          569,
+          8825,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          569,
+          8853,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          757,
+          8797,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          757,
+          8825,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          944,
+          8797,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          944,
+          8825,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          944,
+          8853,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          1132,
+          8797,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          1132,
+          8825,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          144,
+          8956,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "1920": {
+    "screen": [
+      1920,
+      1920,
+      9728
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          360,
+          8062,
+          1200,
+          64
+        ],
+        "scrollWidth": 1198,
+        "clientWidth": 1198
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          668,
+          9060,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          360,
+          148,
+          1200,
+          331
+        ],
+        "scrollWidth": 1200,
+        "clientWidth": 1200
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          420,
+          543,
+          1080,
+          622
+        ],
+        "scrollWidth": 1108,
+        "clientWidth": 1080
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1209,
+          1920,
+          591
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1799,
+          1920,
+          2625
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4424,
+          1920,
+          1080
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          926,
+          4933,
+          577,
+          418
+        ],
+        "scrollWidth": 575,
+        "clientWidth": 575
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          5504,
+          1920,
+          808
+        ],
+        "scrollWidth": 2304,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          6312,
+          1920,
+          879
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          384,
+          7232,
+          1152,
+          360
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1150
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          384,
+          8230,
+          1152,
+          722
+        ],
+        "scrollWidth": 1152,
+        "clientWidth": 1152
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          384,
+          8370,
+          585,
+          582
+        ],
+        "scrollWidth": 583,
+        "clientWidth": 583
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          413,
+          8545,
+          527,
+          282
+        ],
+        "scrollWidth": 525,
+        "clientWidth": 525
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          985,
+          8370,
+          551,
+          582
+        ],
+        "scrollWidth": 549,
+        "clientWidth": 549
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          1014,
+          8545,
+          493,
+          282
+        ],
+        "scrollWidth": 491,
+        "clientWidth": 491
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          9071,
+          1920,
+          657
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9477,
+          1920,
+          252
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          385,
+          8076,
+          113,
+          35
+        ]
+      ],
+      [
+        "Plataforma",
+        [
+          526,
+          8075,
+          104,
+          38
+        ]
+      ],
+      [
+        "Benefícios",
+        [
+          636,
+          8075,
+          82,
+          38
+        ]
+      ],
+      [
+        "Por dentro",
+        [
+          724,
+          8075,
+          86,
+          38
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          1259,
+          8075,
+          125,
+          38
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          1392,
+          8076,
+          143,
+          36
+        ]
+      ],
+      [
+        "Início de sessão12.00112.001",
+        [
+          474,
+          3860,
+          426,
+          31
+        ]
+      ],
+      [
+        "Produto6.2206.220",
+        [
+          482,
+          3897,
+          410,
+          31
+        ]
+      ],
+      [
+        "Carrinho1.3861.386",
+        [
+          490,
+          3934,
+          394,
+          31
+        ]
+      ],
+      [
+        "Checkout653653",
+        [
+          498,
+          3971,
+          377,
+          31
+        ]
+      ],
+      [
+        "Compra443443",
+        [
+          506,
+          4008,
+          361,
+          31
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          474,
+          4178,
+          82,
+          26
+        ]
+      ],
+      [
+        "Produto",
+        [
+          560,
+          4178,
+          82,
+          26
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          646,
+          4178,
+          82,
+          26
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          732,
+          4178,
+          82,
+          26
+        ]
+      ],
+      [
+        "Compra",
+        [
+          818,
+          4178,
+          82,
+          26
+        ]
+      ],
+      [
+        "Conheça as funcionalidades",
+        [
+          417,
+          5261,
+          461,
+          20
+        ]
+      ],
+      [
+        null,
+        [
+          955,
+          5031,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1129,
+          5031,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1302,
+          5031,
+          1,
+          1
+        ]
+      ],
+      [
+        "Indicadores que respeitam o contexto",
+        [
+          624,
+          6107,
+          820,
+          22
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          433,
+          7938,
+          500,
+          22
+        ]
+      ],
+      [
+        null,
+        [
+          416,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          590,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          764,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1017,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1180,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          1343,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          384,
+          9152,
+          213,
+          35
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          621,
+          9186,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          621,
+          9215,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          809,
+          9186,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          809,
+          9215,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          809,
+          9243,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          997,
+          9186,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          997,
+          9215,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          1184,
+          9186,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          1184,
+          9215,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          1184,
+          9243,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          1372,
+          9186,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          1372,
+          9215,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          384,
+          9346,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  }
+}

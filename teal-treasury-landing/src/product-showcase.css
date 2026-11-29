@@ -1,0 +1,243 @@
+.easyon-landing .showcase-scene {
+  padding: 30px 32px 40px;
+  background: radial-gradient(ellipse at 50% 60%, var(--eo-light-faint), transparent 67%);
+  container-type: inline-size;
+}
+
+.showcase-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.showcase-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--eo-text);
+}
+
+.showcase-heading h4 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.25;
+  font-weight: 550;
+}
+
+.showcase-heading > span {
+  flex: none;
+  color: var(--eo-text-on-glass);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.showcase-sales-composition {
+  position: relative;
+  isolation: isolate;
+  width: min(432px, 100%);
+  padding: 0 12px 10px;
+  perspective: 1000px;
+}
+
+.showcase-sales-composition::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 16px 22px 58px 22px;
+  border: 1px solid var(--eo-border);
+  border-radius: var(--eo-radius-panel);
+  background: var(--eo-surface);
+  transform: translate(14px, -12px) rotate(3deg);
+}
+
+.easyon-landing .showcase-sales-panel {
+  --glass-fill: var(--eo-glass-elevated);
+  --glass-shadow: var(--eo-shadow-elevated);
+  padding: clamp(14px, 4.2cqi, 24px);
+  padding-bottom: 32px;
+  border-radius: var(--eo-radius-panel);
+}
+
+.showcase-sales-total { display: grid; gap: 4px; margin: 22px 0 16px; }
+.showcase-sales-total > span, .showcase-kpi-label, .showcase-sales-chart figcaption {
+  color: var(--eo-text-on-glass);
+  font-size: 12px;
+}
+.showcase-sales-total strong {
+  font-size: clamp(24px, 7.5cqi, 40px);
+  font-weight: 530;
+  line-height: 1.06;
+  letter-spacing: -.04em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.showcase-sales-chart { margin: 0; color: var(--eo-silver); }
+.showcase-sales-chart svg { display: block; width: 100%; height: auto; margin-top: 5px; overflow: visible; }
+.showcase-sales-grid { fill: none; stroke: var(--eo-border); }
+.showcase-sales-line { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+.showcase-sales-dot { fill: var(--eo-white); stroke: var(--eo-surface-elevated); stroke-width: 1; }
+.showcase-sales-metrics {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 344px;
+  margin: -18px auto 0;
+}
+.easyon-landing .showcase-sales-kpi {
+  --glass-fill: var(--eo-glass-elevated);
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: var(--eo-radius-card);
+}
+.showcase-sales-kpi:nth-child(2) { position: relative; top: 12px; }
+.showcase-sales-kpi strong { font-size: clamp(17px, 5cqi, 24px); font-weight: 550; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.easyon-landing .showcase-journey { padding-block: 16px 30px; }
+.easyon-landing .showcase-journey-panel {
+  --glass-fill: var(--eo-glass-elevated);
+  --glass-shadow: var(--eo-shadow-elevated);
+  width: min(464px, 100%);
+  padding: 14px clamp(10px, 4cqi, 18px);
+  border-radius: var(--eo-radius-panel);
+}
+.showcase-journey-steps {
+  margin: 15px 0 21px;
+  padding: 0;
+  list-style: none;
+}
+.showcase-journey-step {
+  position: relative;
+  margin-inline: var(--step-inset);
+  --step-inset: 0px;
+  --step-offset: clamp(5px, 1.5cqi, 10px);
+}
+.showcase-journey-step:nth-child(2) { --step-inset: var(--step-offset); }
+.showcase-journey-step:nth-child(3) { --step-inset: calc(var(--step-offset) * 2); }
+.showcase-journey-step:nth-child(4) { --step-inset: calc(var(--step-offset) * 3); }
+.showcase-journey-step:nth-child(5) { --step-inset: calc(var(--step-offset) * 4); }
+.showcase-journey-step + .showcase-journey-step { margin-top: 6px; }
+.showcase-journey-step button {
+  position: relative;
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px;
+  min-height: 31px;
+  padding: 3px 11px;
+  border: 1px solid var(--eo-border);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--eo-bg-secondary) 42%, transparent);
+  color: var(--eo-text);
+  font-size: 12px;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color var(--eo-duration-fast), background-color var(--eo-duration-fast);
+}
+.showcase-journey-step[data-active="true"] button {
+  border-color: var(--eo-border-control);
+  background-color: var(--eo-surface-interactive);
+}
+.showcase-journey-step button:focus-visible { outline-offset: 1px; }
+.showcase-journey-step strong { text-align: right; font-variant-numeric: tabular-nums; }
+.showcase-journey-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding-inline: 11px 6px;
+}
+.showcase-step-detail {
+  display: grid;
+  gap: 5px;
+  line-height: 1.15;
+}
+.showcase-step-detail h5 { margin: 0; font-size: 14px; font-weight: 550; }
+.showcase-detail-volume {
+  font-size: 35px;
+  letter-spacing: -.045em;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+.showcase-detail-caption { color: var(--eo-text-on-glass); font-size: 11px; }
+.showcase-gauge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 104px;
+  aspect-ratio: 1;
+}
+.showcase-gauge svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-width: 2.5; }
+.showcase-gauge-track { stroke: var(--eo-border-raised); }
+.showcase-gauge-arc { stroke: var(--eo-silver); stroke-linecap: round; }
+.showcase-gauge-label { display: grid; justify-items: center; line-height: 1.2; }
+.showcase-gauge-label strong { font-size: 25px; font-weight: 550; font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.showcase-gauge-label > span { color: var(--eo-text-on-glass); font-size: 11px; }
+.showcase-journey-controls {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 14px;
+}
+.showcase-journey-controls button {
+  min-height: 26px;
+  padding-inline: 2px;
+  border: 1px solid var(--eo-border);
+  border-radius: var(--eo-radius-button);
+  background: var(--eo-highlight-soft);
+  color: var(--eo-text-on-glass);
+  font-size: 10px;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--eo-duration-fast), border-color var(--eo-duration-fast), color var(--eo-duration-fast);
+}
+.showcase-journey-controls button:hover { border-color: var(--eo-border-control-hover); }
+.showcase-journey-controls button:focus-visible { outline-offset: 1px; }
+.showcase-journey-controls button[aria-pressed="true"] { background: var(--eo-silver); color: var(--eo-primary-ink); border-color: var(--eo-silver); }
+.showcase-conversion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: 1px solid var(--eo-border);
+  line-height: 1.2;
+}
+.showcase-conversion > span { color: var(--eo-text-on-glass); font-size: 11px; }
+.showcase-conversion strong { font-size: 19px; font-weight: 550; letter-spacing: -.04em; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .easyon-landing .showcase-scene { padding-block: 12px; }
+  .easyon-landing .showcase-journey { padding-block: 8px; }
+  .easyon-landing .showcase-journey-panel { padding-block: 9px; }
+  .showcase-journey-steps { margin: 12px 0 16px; }
+  .showcase-journey-step button { min-height: 28px; padding-block: 2px; }
+  .showcase-journey-step + .showcase-journey-step { margin-top: 4px; }
+  .showcase-journey-detail { padding-inline: 6px 3px; }
+  .showcase-detail-volume { font-size: 31px; }
+  .showcase-gauge { width: 88px; }
+  .showcase-gauge-label strong { font-size: 21px; }
+  .showcase-journey-controls { margin-top: 11px; }
+  .showcase-conversion { margin-top: 9px; padding-top: 7px; }
+}
+
+@media (max-width: 540px) {
+  .easyon-landing .showcase-scene { padding: 12px; }
+  .showcase-sales-composition { padding-inline: 4px; }
+  .showcase-sales-kpi { min-width: 0; }
+  .showcase-kpi-label { font-size: 11px; }
+  .showcase-journey-step button { padding-inline: 7px; }
+  .easyon-landing .showcase-journey { padding: 8px; }
+}
+@media (max-width: 360px) {
+  .showcase-journey-controls button { font-size: 9px; }
+}

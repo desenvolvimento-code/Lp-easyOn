@@ -1,0 +1,65 @@
+{
+  "320x740": {
+    "status": "ok",
+    "visualViewportSimulada": true,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "360x780": {
+    "status": "ok",
+    "visualViewportSimulada": false,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "375x812": {
+    "status": "ok",
+    "visualViewportSimulada": false,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "390x844": {
+    "status": "ok",
+    "visualViewportSimulada": true,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "414x896": {
+    "status": "ok",
+    "visualViewportSimulada": false,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "430x932": {
+    "status": "ok",
+    "visualViewportSimulada": false,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "768x1024": {
+    "status": "ok",
+    "visualViewportSimulada": false,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "820x1180": {
+    "status": "ok",
+    "visualViewportSimulada": false,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  },
+  "844x390": {
+    "status": "ok",
+    "visualViewportSimulada": true,
+    "noOverflow": true,
+    "errors": [],
+    "externalRequests": []
+  }
+}

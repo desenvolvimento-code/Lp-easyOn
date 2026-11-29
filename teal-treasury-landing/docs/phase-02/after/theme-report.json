@@ -1,0 +1,86 @@
+{
+  "checks": [
+    "WCAG AA texto: texto principal ≥ 4.5:1",
+    "WCAG AA texto: texto secundário / fundo principal ≥ 4.5:1",
+    "WCAG AA texto: texto secundário / grafite ≥ 4.5:1",
+    "WCAG AA texto: texto secundário / superfície elevada ≥ 4.5:1",
+    "WCAG AA texto: legenda terciária ≥ 4.5:1",
+    "WCAG AA texto: botão primário ≥ 4.5:1",
+    "WCAG AA texto: texto em vidro / limite claro conservador ≥ 4.5:1",
+    "tokens sem acentos cromáticos",
+    "nenhum backdrop-filter em seções ou palcos inteiros",
+    "moldura sem camada grande de blur",
+    "header não restringe o backdrop dos dropdowns",
+    "hover primário clareia discretamente",
+    "hover secundário realça a borda",
+    "foco de teclado visível",
+    "dropdown com vidro escuro ativo",
+    "cinco variantes com fallback sólido",
+    "camada do header com fallback sólido",
+    "preferência por transparência reduzida detectada",
+    "transparência reduzida usa material sólido",
+    "maior contraste remove blur do header",
+    "cores forçadas mantêm contorno da navegação",
+    "blur reduzido em mobile",
+    "Edge desktop: sem overflow",
+    "Edge desktop: suporte a backdrop-filter",
+    "Edge: cena 1 ativa por scroll",
+    "Edge: cena 2 ativa por scroll",
+    "Edge: cena 3 ativa por scroll",
+    "Edge mobile: sem overflow",
+    "Edge mobile: suporte a backdrop-filter",
+    "Edge: menu mobile abre",
+    "sem erros de JavaScript nos navegadores"
+  ],
+  "contrast": [
+    {
+      "name": "texto principal",
+      "foreground": "#f5f5f7",
+      "background": "#080808",
+      "ratio": 18.39
+    },
+    {
+      "name": "texto secundário / fundo principal",
+      "foreground": "#a1a1aa",
+      "background": "#080808",
+      "ratio": 7.81
+    },
+    {
+      "name": "texto secundário / grafite",
+      "foreground": "#a1a1aa",
+      "background": "#1c1c1e",
+      "ratio": 6.64
+    },
+    {
+      "name": "texto secundário / superfície elevada",
+      "foreground": "#a1a1aa",
+      "background": "#2c2c2e",
+      "ratio": 5.44
+    },
+    {
+      "name": "legenda terciária",
+      "foreground": "#8e8e96",
+      "background": "#080808",
+      "ratio": 6.16
+    },
+    {
+      "name": "botão primário",
+      "foreground": "#080808",
+      "background": "#f5f5f7",
+      "ratio": 18.39
+    },
+    {
+      "name": "texto em vidro / limite claro conservador",
+      "foreground": "#bcbcc5",
+      "background": "#454547",
+      "ratio": 5.07
+    }
+  ],
+  "browsers": {
+    "Chrome": "Passed full layout, motion, visual and theme checks",
+    "Edge": "Passed desktop/mobile rendering, glass support and navigation checks",
+    "Firefox": "Not installed in this environment",
+    "WebKit": "Not installed in this environment"
+  },
+  "errors": []
+}

@@ -1,0 +1,152 @@
+{
+  "1280": {
+    "hero": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1024000
+    },
+    "pagina": {
+      "changed": 28530,
+      "noticeable": 172,
+      "severe": 3,
+      "total": 11617280
+    },
+    "menu": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1024000
+    },
+    "chat": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1024000
+    },
+    "modulos": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1024000
+    },
+    "hero-movimento": {
+      "changed": 15491,
+      "noticeable": 2736,
+      "severe": 166,
+      "total": 1024000
+    },
+    "hero-rolado": {
+      "changed": 16937,
+      "noticeable": 3001,
+      "severe": 479,
+      "total": 1024000
+    },
+    "funil-selecionado": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1024000
+    }
+  },
+  "1440": {
+    "hero": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1296000
+    },
+    "pagina": {
+      "changed": 266,
+      "noticeable": 168,
+      "severe": 3,
+      "total": 13439520
+    },
+    "menu": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1296000
+    },
+    "chat": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1296000
+    },
+    "modulos": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1296000
+    },
+    "hero-movimento": {
+      "changed": 14533,
+      "noticeable": 1992,
+      "severe": 78,
+      "total": 1296000
+    },
+    "hero-rolado": {
+      "changed": 18617,
+      "noticeable": 3840,
+      "severe": 680,
+      "total": 1296000
+    },
+    "funil-selecionado": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 1296000
+    }
+  },
+  "1920": {
+    "hero": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 2073600
+    },
+    "pagina": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 18677760
+    },
+    "menu": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 2073600
+    },
+    "chat": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 2073600
+    },
+    "modulos": {
+      "changed": 0,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 2073600
+    },
+    "hero-movimento": {
+      "changed": 38863,
+      "noticeable": 6177,
+      "severe": 1488,
+      "total": 2073600
+    },
+    "hero-rolado": {
+      "changed": 41745,
+      "noticeable": 6672,
+      "severe": 833,
+      "total": 2073600
+    },
+    "funil-selecionado": {
+      "changed": 4,
+      "noticeable": 0,
+      "severe": 0,
+      "total": 2073600
+    }
+  }
+}

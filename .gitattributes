@@ -1,0 +1,2 @@
+# Keep the byte hashes of the official brand assets stable on Windows checkouts.
+teal-treasury-landing/public/brand/*.svg text eol=lf

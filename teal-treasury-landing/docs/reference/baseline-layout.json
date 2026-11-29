@@ -1,0 +1,68 @@
+{
+  "desktop": [
+    {
+      "className": "ttl-nav-in",
+      "width": 1200,
+      "height": 64
+    },
+    {
+      "className": "ttl-wrap ttl-hero-head",
+      "width": 1200,
+      "height": 330.6875
+    },
+    {
+      "className": "ttl-device-wrap",
+      "width": 1080,
+      "height": 620
+    },
+    {
+      "className": "ttl-stage",
+      "width": 581.669921875,
+      "height": 499.2000732421875
+    }
+  ],
+  "tablet": [
+    {
+      "className": "ttl-nav-in",
+      "width": 820,
+      "height": 64
+    },
+    {
+      "className": "ttl-wrap ttl-hero-head",
+      "width": 820,
+      "height": 264.78125
+    },
+    {
+      "className": "ttl-device-wrap",
+      "width": 820,
+      "height": 725.1875
+    },
+    {
+      "className": "ttl-stage",
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "mobile": [
+    {
+      "className": "ttl-nav-in",
+      "width": 390,
+      "height": 64
+    },
+    {
+      "className": "ttl-wrap ttl-hero-head",
+      "width": 390,
+      "height": 367.375
+    },
+    {
+      "className": "ttl-device-wrap",
+      "width": 390,
+      "height": 1094.4375
+    },
+    {
+      "className": "ttl-stage",
+      "width": 0,
+      "height": 0
+    }
+  ]
+}

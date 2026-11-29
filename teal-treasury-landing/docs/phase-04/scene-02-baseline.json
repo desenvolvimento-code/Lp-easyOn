@@ -1,0 +1,12 @@
+{
+  "markup": "<span class=\"ttl-bokeh\" aria-hidden=\"true\"></span><span class=\"ttl-chipfloat ttl-chipfloat-a\">VTEX + Google Analytics 4</span><span class=\"ttl-chipfloat ttl-chipfloat-b\">Conciliação por identificador</span><div class=\"ttl-phone easyon-photo-phone\"><div class=\"ttl-phone-screen\"><img class=\"\" alt=\"Tela mobile real de conciliação de pedidos entre VTEX e GA4, com dados ilustrativos\" loading=\"lazy\" decoding=\"async\" src=\"/images/easyon/analytics-mobile.webp\"></div></div>",
+  "rect": [
+    332.94720458984375,
+    242.32501220703125,
+    228.32769775390625,
+    426.38812255859375
+  ],
+  "transform": "matrix3d(0.989326, 0.0348145, 0.141499, -0.000128636, -0.0442622, 0.996956, 0.0641785, -5.83441e-05, -0.138834, -0.0697565, 0.987856, -0.000898051, 0, 0, 0, 1)",
+  "bokeh": "ttl-drift",
+  "chip": "ttl-bob"
+}

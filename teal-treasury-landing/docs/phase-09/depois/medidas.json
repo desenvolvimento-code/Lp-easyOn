@@ -1,0 +1,4544 @@
+{
+  "320": {
+    "screen": [
+      320,
+      320,
+      9299
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          8,
+          300,
+          60
+        ],
+        "scrollWidth": 298,
+        "clientWidth": 298
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          16,
+          678,
+          288,
+          50
+        ],
+        "scrollWidth": 286,
+        "clientWidth": 286
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          104,
+          320,
+          297
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          427,
+          320,
+          698
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1178,
+          320,
+          454
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1632,
+          320,
+          2119
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          16,
+          1899,
+          288,
+          337
+        ],
+        "scrollWidth": 288,
+        "clientWidth": 288
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          16,
+          2506,
+          288,
+          429
+        ],
+        "scrollWidth": 288,
+        "clientWidth": 288
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          16,
+          3204,
+          288,
+          515
+        ],
+        "scrollWidth": 288,
+        "clientWidth": 288
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3751,
+          320,
+          1181
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          16,
+          4507,
+          288,
+          393
+        ],
+        "scrollWidth": 286,
+        "clientWidth": 286
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4932,
+          320,
+          642
+        ],
+        "scrollWidth": 384,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5574,
+          320,
+          743
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          18,
+          6354,
+          284,
+          302
+        ],
+        "scrollWidth": 400,
+        "clientWidth": 286
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          16,
+          6720,
+          288,
+          470
+        ],
+        "scrollWidth": 286,
+        "clientWidth": 286
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          16,
+          7255,
+          288,
+          1167
+        ],
+        "scrollWidth": 288,
+        "clientWidth": 288
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          16,
+          7461,
+          288,
+          482
+        ],
+        "scrollWidth": 286,
+        "clientWidth": 286
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          30,
+          7648,
+          260,
+          168
+        ],
+        "scrollWidth": 266,
+        "clientWidth": 258
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          16,
+          7959,
+          288,
+          462
+        ],
+        "scrollWidth": 286,
+        "clientWidth": 286
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          30,
+          8126,
+          260,
+          168
+        ],
+        "scrollWidth": 266,
+        "clientWidth": 258
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8454,
+          320,
+          845
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9226,
+          320,
+          73
+        ],
+        "scrollWidth": 320,
+        "clientWidth": 320
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          33,
+          4620,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          118,
+          4620,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          203,
+          4620,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          33,
+          7833,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          118,
+          7833,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          204,
+          7833,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          33,
+          8311,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          118,
+          8311,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          204,
+          8311,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "360": {
+    "screen": [
+      360,
+      360,
+      9062
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          8,
+          340,
+          60
+        ],
+        "scrollWidth": 338,
+        "clientWidth": 338
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          18,
+          718,
+          324,
+          50
+        ],
+        "scrollWidth": 322,
+        "clientWidth": 322
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          104,
+          360,
+          282
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          412,
+          360,
+          748
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1212,
+          360,
+          427
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1639,
+          360,
+          2093
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          18,
+          1906,
+          324,
+          329
+        ],
+        "scrollWidth": 324,
+        "clientWidth": 324
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          18,
+          2481,
+          324,
+          457
+        ],
+        "scrollWidth": 324,
+        "clientWidth": 324
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          18,
+          3184,
+          324,
+          517
+        ],
+        "scrollWidth": 324,
+        "clientWidth": 324
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3732,
+          360,
+          1161
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          18,
+          4470,
+          324,
+          391
+        ],
+        "scrollWidth": 322,
+        "clientWidth": 322
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4893,
+          360,
+          622
+        ],
+        "scrollWidth": 432,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5515,
+          360,
+          674
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          20,
+          6225,
+          319,
+          282
+        ],
+        "scrollWidth": 402,
+        "clientWidth": 322
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          18,
+          6570,
+          324,
+          460
+        ],
+        "scrollWidth": 322,
+        "clientWidth": 322
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          18,
+          7094,
+          324,
+          1082
+        ],
+        "scrollWidth": 324,
+        "clientWidth": 324
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          18,
+          7247,
+          324,
+          457
+        ],
+        "scrollWidth": 322,
+        "clientWidth": 322
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          33,
+          7389,
+          294,
+          186
+        ],
+        "scrollWidth": 300,
+        "clientWidth": 292
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          18,
+          7720,
+          324,
+          457
+        ],
+        "scrollWidth": 322,
+        "clientWidth": 322
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          33,
+          7862,
+          294,
+          186
+        ],
+        "scrollWidth": 300,
+        "clientWidth": 292
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8208,
+          360,
+          854
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          8981,
+          360,
+          81
+        ],
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          35,
+          4565,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          132,
+          4565,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          229,
+          4565,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          36,
+          7592,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          133,
+          7592,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          229,
+          7592,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          36,
+          8065,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          133,
+          8065,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          229,
+          8065,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "375": {
+    "screen": [
+      375,
+      375,
+      9104
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          8,
+          355,
+          60
+        ],
+        "scrollWidth": 353,
+        "clientWidth": 353
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          19,
+          750,
+          338,
+          50
+        ],
+        "scrollWidth": 336,
+        "clientWidth": 336
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          104,
+          375,
+          285
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          415,
+          375,
+          769
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1218,
+          375,
+          427
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1645,
+          375,
+          2116
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          19,
+          1912,
+          338,
+          334
+        ],
+        "scrollWidth": 338,
+        "clientWidth": 338
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          19,
+          2492,
+          338,
+          472
+        ],
+        "scrollWidth": 338,
+        "clientWidth": 338
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          19,
+          3209,
+          338,
+          521
+        ],
+        "scrollWidth": 338,
+        "clientWidth": 338
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3762,
+          375,
+          1167
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          19,
+          4499,
+          338,
+          398
+        ],
+        "scrollWidth": 336,
+        "clientWidth": 336
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4929,
+          375,
+          622
+        ],
+        "scrollWidth": 450,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5551,
+          375,
+          650
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          21,
+          6238,
+          332,
+          283
+        ],
+        "scrollWidth": 416,
+        "clientWidth": 336
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          19,
+          6585,
+          338,
+          469
+        ],
+        "scrollWidth": 336,
+        "clientWidth": 336
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          19,
+          7118,
+          338,
+          1098
+        ],
+        "scrollWidth": 338,
+        "clientWidth": 338
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          19,
+          7270,
+          338,
+          465
+        ],
+        "scrollWidth": 336,
+        "clientWidth": 336
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          34,
+          7413,
+          306,
+          193
+        ],
+        "scrollWidth": 312,
+        "clientWidth": 304
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          19,
+          7751,
+          338,
+          465
+        ],
+        "scrollWidth": 336,
+        "clientWidth": 336
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          34,
+          7893,
+          306,
+          193
+        ],
+        "scrollWidth": 312,
+        "clientWidth": 304
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8247,
+          375,
+          857
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9020,
+          375,
+          85
+        ],
+        "scrollWidth": 375,
+        "clientWidth": 375
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          36,
+          4595,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          137,
+          4595,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          239,
+          4595,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          37,
+          7622,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          138,
+          7622,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          239,
+          7622,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          37,
+          8103,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          138,
+          8103,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          239,
+          8103,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "390": {
+    "screen": [
+      390,
+      390,
+      9082
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          8246,
+          370,
+          60
+        ],
+        "scrollWidth": 368,
+        "clientWidth": 368
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          20,
+          9020,
+          351,
+          50
+        ],
+        "scrollWidth": 349,
+        "clientWidth": 349
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          104,
+          390,
+          288
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          418,
+          390,
+          790
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1242,
+          390,
+          427
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1669,
+          390,
+          2093
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          20,
+          1913,
+          351,
+          339
+        ],
+        "scrollWidth": 351,
+        "clientWidth": 351
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          20,
+          2475,
+          351,
+          486
+        ],
+        "scrollWidth": 351,
+        "clientWidth": 351
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          20,
+          3206,
+          351,
+          524
+        ],
+        "scrollWidth": 351,
+        "clientWidth": 351
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3763,
+          390,
+          1130
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          20,
+          4475,
+          351,
+          385
+        ],
+        "scrollWidth": 349,
+        "clientWidth": 349
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4893,
+          390,
+          625
+        ],
+        "scrollWidth": 468,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5517,
+          390,
+          650
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          20,
+          6199,
+          351,
+          289
+        ],
+        "scrollWidth": 429,
+        "clientWidth": 349
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          20,
+          6553,
+          351,
+          478
+        ],
+        "scrollWidth": 349,
+        "clientWidth": 349
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          20,
+          7094,
+          351,
+          1113
+        ],
+        "scrollWidth": 351,
+        "clientWidth": 351
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          20,
+          7247,
+          351,
+          472
+        ],
+        "scrollWidth": 349,
+        "clientWidth": 349
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          36,
+          7390,
+          319,
+          199
+        ],
+        "scrollWidth": 325,
+        "clientWidth": 317
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          20,
+          7735,
+          351,
+          472
+        ],
+        "scrollWidth": 349,
+        "clientWidth": 349
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          36,
+          7878,
+          319,
+          199
+        ],
+        "scrollWidth": 325,
+        "clientWidth": 317
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8239,
+          390,
+          843
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          8994,
+          390,
+          88
+        ],
+        "scrollWidth": 390,
+        "clientWidth": 390
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          38,
+          4552,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          143,
+          4552,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          248,
+          4552,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          39,
+          7606,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          144,
+          7606,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          248,
+          7606,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          39,
+          8095,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          144,
+          8095,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          248,
+          8095,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "414": {
+    "screen": [
+      414,
+      414,
+      9112
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          8,
+          394,
+          60
+        ],
+        "scrollWidth": 392,
+        "clientWidth": 392
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          21,
+          834,
+          373,
+          50
+        ],
+        "scrollWidth": 371,
+        "clientWidth": 371
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          104,
+          414,
+          293
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          423,
+          414,
+          823
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1280,
+          414,
+          427
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1708,
+          414,
+          2092
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          21,
+          1951,
+          373,
+          349
+        ],
+        "scrollWidth": 373,
+        "clientWidth": 373
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          21,
+          2522,
+          373,
+          492
+        ],
+        "scrollWidth": 373,
+        "clientWidth": 373
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          21,
+          3236,
+          373,
+          531
+        ],
+        "scrollWidth": 373,
+        "clientWidth": 373
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3799,
+          414,
+          1114
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          21,
+          4493,
+          373,
+          389
+        ],
+        "scrollWidth": 371,
+        "clientWidth": 371
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4913,
+          414,
+          629
+        ],
+        "scrollWidth": 497,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5542,
+          414,
+          627
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          23,
+          6206,
+          367,
+          287
+        ],
+        "scrollWidth": 451,
+        "clientWidth": 371
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          21,
+          6557,
+          373,
+          492
+        ],
+        "scrollWidth": 371,
+        "clientWidth": 371
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          21,
+          7113,
+          373,
+          1119
+        ],
+        "scrollWidth": 373,
+        "clientWidth": 373
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          21,
+          7266,
+          373,
+          485
+        ],
+        "scrollWidth": 371,
+        "clientWidth": 371
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          38,
+          7410,
+          338,
+          210
+        ],
+        "scrollWidth": 344,
+        "clientWidth": 336
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          21,
+          7766,
+          373,
+          466
+        ],
+        "scrollWidth": 371,
+        "clientWidth": 371
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          38,
+          7910,
+          338,
+          210
+        ],
+        "scrollWidth": 344,
+        "clientWidth": 336
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8264,
+          414,
+          848
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9019,
+          414,
+          93
+        ],
+        "scrollWidth": 414,
+        "clientWidth": 414
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          40,
+          4570,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          152,
+          4570,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          263,
+          4570,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          41,
+          7637,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          152,
+          7637,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          264,
+          7637,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          41,
+          8137,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          152,
+          8137,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          264,
+          8137,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "430": {
+    "screen": [
+      430,
+      430,
+      9137
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          8,
+          410,
+          60
+        ],
+        "scrollWidth": 408,
+        "clientWidth": 408
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          22,
+          870,
+          387,
+          50
+        ],
+        "scrollWidth": 385,
+        "clientWidth": 385
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          104,
+          430,
+          296
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          426,
+          430,
+          846
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1306,
+          430,
+          427
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1733,
+          430,
+          2104
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          22,
+          1977,
+          387,
+          356
+        ],
+        "scrollWidth": 387,
+        "clientWidth": 387
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          22,
+          2555,
+          387,
+          492
+        ],
+        "scrollWidth": 387,
+        "clientWidth": 387
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          22,
+          3269,
+          387,
+          536
+        ],
+        "scrollWidth": 387,
+        "clientWidth": 387
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3837,
+          430,
+          1115
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          22,
+          4530,
+          387,
+          390
+        ],
+        "scrollWidth": 385,
+        "clientWidth": 385
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4952,
+          430,
+          610
+        ],
+        "scrollWidth": 516,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5561,
+          430,
+          627
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          24,
+          6225,
+          381,
+          289
+        ],
+        "scrollWidth": 465,
+        "clientWidth": 385
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          22,
+          6578,
+          387,
+          477
+        ],
+        "scrollWidth": 385,
+        "clientWidth": 385
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          22,
+          7119,
+          387,
+          1136
+        ],
+        "scrollWidth": 387,
+        "clientWidth": 387
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          22,
+          7271,
+          387,
+          493
+        ],
+        "scrollWidth": 385,
+        "clientWidth": 385
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          7416,
+          351,
+          217
+        ],
+        "scrollWidth": 357,
+        "clientWidth": 349
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          22,
+          7780,
+          387,
+          474
+        ],
+        "scrollWidth": 385,
+        "clientWidth": 385
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          39,
+          7925,
+          351,
+          217
+        ],
+        "scrollWidth": 357,
+        "clientWidth": 349
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8286,
+          430,
+          851
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9041,
+          430,
+          96
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          41,
+          4608,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          157,
+          4608,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          274,
+          4608,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          7650,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          158,
+          7650,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          274,
+          7650,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          42,
+          8159,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          158,
+          8159,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          274,
+          8159,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "768": {
+    "screen": [
+      768,
+      768,
+      8107
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          228,
+          748,
+          60
+        ],
+        "scrollWidth": 746,
+        "clientWidth": 746
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          174,
+          1178,
+          420,
+          54
+        ],
+        "scrollWidth": 418,
+        "clientWidth": 418
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          122,
+          768,
+          279
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          440,
+          768,
+          633
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1107,
+          768,
+          397
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1504,
+          768,
+          1644
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          24,
+          1588,
+          400,
+          372
+        ],
+        "scrollWidth": 400,
+        "clientWidth": 400
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          24,
+          2011,
+          400,
+          492
+        ],
+        "scrollWidth": 400,
+        "clientWidth": 400
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          24,
+          2554,
+          400,
+          552
+        ],
+        "scrollWidth": 400,
+        "clientWidth": 400
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3147,
+          768,
+          820
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          359,
+          3536,
+          385,
+          390
+        ],
+        "scrollWidth": 383,
+        "clientWidth": 383
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          3967,
+          768,
+          586
+        ],
+        "scrollWidth": 922,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          4552,
+          768,
+          643
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          29,
+          5240,
+          709,
+          274
+        ],
+        "scrollWidth": 798,
+        "clientWidth": 718
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          24,
+          5596,
+          720,
+          340
+        ],
+        "scrollWidth": 718,
+        "clientWidth": 718
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          6017,
+          720,
+          1304
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 720
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          24,
+          6171,
+          720,
+          567
+        ],
+        "scrollWidth": 718,
+        "clientWidth": 718
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          47,
+          6321,
+          674,
+          299
+        ],
+        "scrollWidth": 672,
+        "clientWidth": 672
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          24,
+          6754,
+          720,
+          567
+        ],
+        "scrollWidth": 718,
+        "clientWidth": 718
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          47,
+          6904,
+          674,
+          299
+        ],
+        "scrollWidth": 672,
+        "clientWidth": 672
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          7362,
+          768,
+          745
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          7951,
+          768,
+          156
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          378,
+          3614,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          494,
+          3614,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          610,
+          3614,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          50,
+          6638,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          273,
+          6638,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          497,
+          6638,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          50,
+          7221,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          273,
+          7221,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          497,
+          7221,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "820": {
+    "screen": [
+      820,
+      820,
+      8233
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          10,
+          7061,
+          800,
+          60
+        ],
+        "scrollWidth": 798,
+        "clientWidth": 798
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          200,
+          8167,
+          420,
+          54
+        ],
+        "scrollWidth": 418,
+        "clientWidth": 418
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          0,
+          124,
+          820,
+          279
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          0,
+          444,
+          820,
+          666
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1144,
+          820,
+          405
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1549,
+          820,
+          1667
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          24,
+          1637,
+          430,
+          385
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          24,
+          2073,
+          430,
+          492
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-feat-inline",
+        "box": [
+          24,
+          2616,
+          430,
+          557
+        ],
+        "scrollWidth": 430,
+        "clientWidth": 430
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3216,
+          820,
+          835
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          382,
+          3614,
+          414,
+          393
+        ],
+        "scrollWidth": 412,
+        "clientWidth": 412
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4051,
+          820,
+          591
+        ],
+        "scrollWidth": 984,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          4642,
+          820,
+          654
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          24,
+          5340,
+          772,
+          284
+        ],
+        "scrollWidth": 850,
+        "clientWidth": 770
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          24,
+          5711,
+          772,
+          340
+        ],
+        "scrollWidth": 770,
+        "clientWidth": 770
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          24,
+          6138,
+          772,
+          1307
+        ],
+        "scrollWidth": 772,
+        "clientWidth": 772
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          24,
+          6294,
+          772,
+          567
+        ],
+        "scrollWidth": 770,
+        "clientWidth": 770
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          47,
+          6444,
+          726,
+          299
+        ],
+        "scrollWidth": 724,
+        "clientWidth": 724
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          24,
+          6877,
+          772,
+          567
+        ],
+        "scrollWidth": 770,
+        "clientWidth": 770
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          47,
+          7027,
+          726,
+          299
+        ],
+        "scrollWidth": 724,
+        "clientWidth": 724
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          7488,
+          820,
+          745
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          8076,
+          820,
+          157
+        ],
+        "scrollWidth": 820,
+        "clientWidth": 820
+      }
+    ],
+    "controls": [
+      [
+        null,
+        [
+          403,
+          3695,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          527,
+          3695,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          652,
+          3695,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          50,
+          6760,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          291,
+          6760,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          531,
+          6760,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          50,
+          7343,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          291,
+          7343,
+          1,
+          1
+        ]
+      ],
+      [
+        null,
+        [
+          531,
+          7343,
+          1,
+          1
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "1280": {
+    "screen": [
+      1280,
+      1280,
+      9076
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          40,
+          3024,
+          1200,
+          64
+        ],
+        "scrollWidth": 1198,
+        "clientWidth": 1198
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          348,
+          3742,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          40,
+          148,
+          1200,
+          331
+        ],
+        "scrollWidth": 1200,
+        "clientWidth": 1200
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          100,
+          543,
+          1080,
+          622
+        ],
+        "scrollWidth": 1110,
+        "clientWidth": 1080
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1209,
+          1280,
+          591
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1799,
+          1280,
+          2020
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          3820,
+          1280,
+          1080
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          606,
+          4362,
+          577,
+          418
+        ],
+        "scrollWidth": 575,
+        "clientWidth": 575
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          4899,
+          1280,
+          808
+        ],
+        "scrollWidth": 1536,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5708,
+          1280,
+          879
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          122,
+          6663,
+          1037,
+          324
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1150
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          64,
+          7067,
+          1152,
+          398
+        ],
+        "scrollWidth": 1150,
+        "clientWidth": 1150
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          64,
+          7625,
+          1152,
+          707
+        ],
+        "scrollWidth": 1152,
+        "clientWidth": 1152
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          64,
+          7754,
+          585,
+          578
+        ],
+        "scrollWidth": 583,
+        "clientWidth": 583
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          92,
+          7926,
+          529,
+          283
+        ],
+        "scrollWidth": 527,
+        "clientWidth": 527
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          665,
+          7754,
+          551,
+          578
+        ],
+        "scrollWidth": 549,
+        "clientWidth": 549
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          692,
+          7926,
+          496,
+          283
+        ],
+        "scrollWidth": 494,
+        "clientWidth": 494
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8452,
+          1280,
+          624
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          8857,
+          1280,
+          219
+        ],
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          65,
+          3038,
+          113,
+          35
+        ]
+      ],
+      [
+        "Plataforma",
+        [
+          206,
+          3037,
+          104,
+          38
+        ]
+      ],
+      [
+        "Benefícios",
+        [
+          316,
+          3037,
+          82,
+          38
+        ]
+      ],
+      [
+        "Por dentro",
+        [
+          404,
+          3037,
+          86,
+          38
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          939,
+          3037,
+          125,
+          38
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          1072,
+          3038,
+          143,
+          36
+        ]
+      ],
+      [
+        "Início de sessão12.00112.001",
+        [
+          154,
+          3228,
+          426,
+          31
+        ]
+      ],
+      [
+        "Produto6.2206.220",
+        [
+          162,
+          3265,
+          410,
+          31
+        ]
+      ],
+      [
+        "Carrinho1.3861.386",
+        [
+          170,
+          3302,
+          394,
+          31
+        ]
+      ],
+      [
+        "Checkout653653",
+        [
+          178,
+          3339,
+          377,
+          31
+        ]
+      ],
+      [
+        "Compra443443",
+        [
+          186,
+          3376,
+          361,
+          31
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          154,
+          3546,
+          82,
+          26
+        ]
+      ],
+      [
+        "Produto",
+        [
+          240,
+          3546,
+          82,
+          26
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          326,
+          3546,
+          82,
+          26
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          412,
+          3546,
+          82,
+          26
+        ]
+      ],
+      [
+        "Compra",
+        [
+          498,
+          3546,
+          82,
+          26
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          166,
+          6894,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          113,
+          7333,
+          500,
+          22
+        ]
+      ],
+      [
+        "Clientes",
+        [
+          96,
+          8235,
+          171,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          95,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "Segmentação",
+        [
+          271,
+          8235,
+          171,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          270,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "Canais",
+        [
+          446,
+          8235,
+          171,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          445,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "Produtos",
+        [
+          696,
+          8235,
+          160,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          695,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "Estoque",
+        [
+          860,
+          8235,
+          160,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          859,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "Notas fiscais",
+        [
+          1024,
+          8235,
+          160,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          1023,
+          8234,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          64,
+          8533,
+          213,
+          35
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          301,
+          8567,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          301,
+          8595,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          489,
+          8567,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          489,
+          8595,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          489,
+          8623,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          677,
+          8567,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          677,
+          8595,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          864,
+          8567,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          864,
+          8595,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          864,
+          8623,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          1052,
+          8567,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          1052,
+          8595,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          64,
+          8727,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "1440": {
+    "screen": [
+      1440,
+      1440,
+      9333
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          120,
+          3154,
+          1200,
+          64
+        ],
+        "scrollWidth": 1198,
+        "clientWidth": 1198
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          428,
+          3972,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          120,
+          148,
+          1200,
+          331
+        ],
+        "scrollWidth": 1200,
+        "clientWidth": 1200
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          180,
+          543,
+          1080,
+          622
+        ],
+        "scrollWidth": 1110,
+        "clientWidth": 1080
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1209,
+          1440,
+          591
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1799,
+          1440,
+          2236
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4036,
+          1440,
+          1080
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          686,
+          4578,
+          577,
+          418
+        ],
+        "scrollWidth": 575,
+        "clientWidth": 575
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          5115,
+          1440,
+          808
+        ],
+        "scrollWidth": 1728,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          5924,
+          1440,
+          879
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          202,
+          6879,
+          1037,
+          324
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1150
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          144,
+          7283,
+          1152,
+          398
+        ],
+        "scrollWidth": 1150,
+        "clientWidth": 1150
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          144,
+          7841,
+          1152,
+          721
+        ],
+        "scrollWidth": 1152,
+        "clientWidth": 1152
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          144,
+          7980,
+          585,
+          582
+        ],
+        "scrollWidth": 583,
+        "clientWidth": 583
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          173,
+          8156,
+          527,
+          282
+        ],
+        "scrollWidth": 525,
+        "clientWidth": 525
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          745,
+          7980,
+          551,
+          582
+        ],
+        "scrollWidth": 549,
+        "clientWidth": 549
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          774,
+          8156,
+          493,
+          282
+        ],
+        "scrollWidth": 491,
+        "clientWidth": 491
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          8682,
+          1440,
+          651
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9087,
+          1440,
+          246
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          145,
+          3168,
+          113,
+          35
+        ]
+      ],
+      [
+        "Plataforma",
+        [
+          286,
+          3167,
+          104,
+          38
+        ]
+      ],
+      [
+        "Benefícios",
+        [
+          396,
+          3167,
+          82,
+          38
+        ]
+      ],
+      [
+        "Por dentro",
+        [
+          484,
+          3167,
+          86,
+          38
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          1019,
+          3167,
+          125,
+          38
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          1152,
+          3168,
+          143,
+          36
+        ]
+      ],
+      [
+        "Início de sessão12.00112.001",
+        [
+          234,
+          3408,
+          426,
+          31
+        ]
+      ],
+      [
+        "Produto6.2206.220",
+        [
+          242,
+          3445,
+          410,
+          31
+        ]
+      ],
+      [
+        "Carrinho1.3861.386",
+        [
+          250,
+          3482,
+          394,
+          31
+        ]
+      ],
+      [
+        "Checkout653653",
+        [
+          258,
+          3519,
+          377,
+          31
+        ]
+      ],
+      [
+        "Compra443443",
+        [
+          266,
+          3556,
+          361,
+          31
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          234,
+          3726,
+          82,
+          26
+        ]
+      ],
+      [
+        "Produto",
+        [
+          320,
+          3726,
+          82,
+          26
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          406,
+          3726,
+          82,
+          26
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          492,
+          3726,
+          82,
+          26
+        ]
+      ],
+      [
+        "Compra",
+        [
+          578,
+          3726,
+          82,
+          26
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          246,
+          7110,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          193,
+          7549,
+          500,
+          22
+        ]
+      ],
+      [
+        "Clientes",
+        [
+          177,
+          8463,
+          170,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          176,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "Segmentação",
+        [
+          351,
+          8463,
+          170,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          350,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "Canais",
+        [
+          525,
+          8463,
+          170,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          524,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "Produtos",
+        [
+          778,
+          8463,
+          159,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          777,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "Estoque",
+        [
+          941,
+          8463,
+          159,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          940,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "Notas fiscais",
+        [
+          1104,
+          8463,
+          159,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          1103,
+          8462,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          144,
+          8763,
+          213,
+          35
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          381,
+          8797,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          381,
+          8825,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          569,
+          8797,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          569,
+          8825,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          569,
+          8853,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          757,
+          8797,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          757,
+          8825,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          944,
+          8797,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          944,
+          8825,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          944,
+          8853,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          1132,
+          8797,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          1132,
+          8825,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          144,
+          8956,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  },
+  "1920": {
+    "screen": [
+      1920,
+      1920,
+      9728
+    ],
+    "main": [
+      {
+        "name": "ttl-nav-in",
+        "box": [
+          360,
+          3388,
+          1200,
+          64
+        ],
+        "scrollWidth": 1198,
+        "clientWidth": 1198
+      },
+      {
+        "name": "easyon-chat-launcher glass-surface",
+        "box": [
+          668,
+          4386,
+          584,
+          54
+        ],
+        "scrollWidth": 582,
+        "clientWidth": 582
+      },
+      {
+        "name": "ttl-wrap ttl-hero-head",
+        "box": [
+          360,
+          148,
+          1200,
+          331
+        ],
+        "scrollWidth": 1200,
+        "clientWidth": 1200
+      },
+      {
+        "name": "ttl-device-wrap",
+        "box": [
+          420,
+          543,
+          1080,
+          622
+        ],
+        "scrollWidth": 1110,
+        "clientWidth": 1080
+      },
+      {
+        "name": "ttl-sec ttl-benefits",
+        "box": [
+          0,
+          1209,
+          1920,
+          591
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-sec ttl-feats",
+        "box": [
+          0,
+          1799,
+          1920,
+          2625
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-sec ttl-cov",
+        "box": [
+          0,
+          4424,
+          1920,
+          1080
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "coverage-demo",
+        "box": [
+          926,
+          4967,
+          577,
+          418
+        ],
+        "scrollWidth": 575,
+        "clientWidth": 575
+      },
+      {
+        "name": "ttl-sec ttl-price",
+        "box": [
+          0,
+          5504,
+          1920,
+          808
+        ],
+        "scrollWidth": 2304,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-sec ttl-faq",
+        "box": [
+          0,
+          6312,
+          1920,
+          879
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-cta",
+        "box": [
+          442,
+          7268,
+          1037,
+          324
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1150
+      },
+      {
+        "name": "ttl-op",
+        "box": [
+          384,
+          7672,
+          1152,
+          398
+        ],
+        "scrollWidth": 1150,
+        "clientWidth": 1150
+      },
+      {
+        "name": "easyon-expansion",
+        "box": [
+          384,
+          8230,
+          1152,
+          722
+        ],
+        "scrollWidth": 1152,
+        "clientWidth": 1152
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          384,
+          8370,
+          585,
+          582
+        ],
+        "scrollWidth": 583,
+        "clientWidth": 583
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          413,
+          8545,
+          527,
+          282
+        ],
+        "scrollWidth": 525,
+        "clientWidth": 525
+      },
+      {
+        "name": "expansion-module",
+        "box": [
+          985,
+          8370,
+          551,
+          582
+        ],
+        "scrollWidth": 549,
+        "clientWidth": 549
+      },
+      {
+        "name": "expansion-visual",
+        "box": [
+          1014,
+          8545,
+          493,
+          282
+        ],
+        "scrollWidth": 491,
+        "clientWidth": 491
+      },
+      {
+        "name": "ttl-foot",
+        "box": [
+          0,
+          9071,
+          1920,
+          657
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      },
+      {
+        "name": "ttl-bigmark",
+        "box": [
+          0,
+          9477,
+          1920,
+          252
+        ],
+        "scrollWidth": 1920,
+        "clientWidth": 1920
+      }
+    ],
+    "controls": [
+      [
+        "easyOn",
+        [
+          385,
+          3402,
+          113,
+          35
+        ]
+      ],
+      [
+        "Plataforma",
+        [
+          526,
+          3401,
+          104,
+          38
+        ]
+      ],
+      [
+        "Benefícios",
+        [
+          636,
+          3401,
+          82,
+          38
+        ]
+      ],
+      [
+        "Por dentro",
+        [
+          724,
+          3401,
+          86,
+          38
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          1259,
+          3401,
+          125,
+          38
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          1392,
+          3402,
+          143,
+          36
+        ]
+      ],
+      [
+        "Início de sessão12.00112.001",
+        [
+          474,
+          3732,
+          426,
+          31
+        ]
+      ],
+      [
+        "Produto6.2206.220",
+        [
+          482,
+          3769,
+          410,
+          31
+        ]
+      ],
+      [
+        "Carrinho1.3861.386",
+        [
+          490,
+          3806,
+          394,
+          31
+        ]
+      ],
+      [
+        "Checkout653653",
+        [
+          498,
+          3843,
+          377,
+          31
+        ]
+      ],
+      [
+        "Compra443443",
+        [
+          506,
+          3880,
+          361,
+          31
+        ]
+      ],
+      [
+        "Sessão",
+        [
+          474,
+          4050,
+          82,
+          26
+        ]
+      ],
+      [
+        "Produto",
+        [
+          560,
+          4050,
+          82,
+          26
+        ]
+      ],
+      [
+        "Carrinho",
+        [
+          646,
+          4050,
+          82,
+          26
+        ]
+      ],
+      [
+        "Checkout",
+        [
+          732,
+          4050,
+          82,
+          26
+        ]
+      ],
+      [
+        "Compra",
+        [
+          818,
+          4050,
+          82,
+          26
+        ]
+      ],
+      [
+        "Explore a plataforma",
+        [
+          486,
+          7499,
+          160,
+          40
+        ]
+      ],
+      [
+        "Conheça o painel easyOn",
+        [
+          433,
+          7938,
+          500,
+          22
+        ]
+      ],
+      [
+        "Clientes",
+        [
+          417,
+          8853,
+          170,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          416,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "Segmentação",
+        [
+          591,
+          8853,
+          170,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          590,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "Canais",
+        [
+          765,
+          8853,
+          170,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          764,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "Produtos",
+        [
+          1018,
+          8853,
+          159,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          1017,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "Estoque",
+        [
+          1181,
+          8853,
+          159,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          1180,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "Notas fiscais",
+        [
+          1344,
+          8853,
+          159,
+          38
+        ]
+      ],
+      [
+        null,
+        [
+          1343,
+          8852,
+          1,
+          1
+        ]
+      ],
+      [
+        "easyOn",
+        [
+          384,
+          9152,
+          213,
+          35
+        ]
+      ],
+      [
+        "Conheça o easyOn",
+        [
+          621,
+          9186,
+          107,
+          20
+        ]
+      ],
+      [
+        "Acesse sua conta",
+        [
+          621,
+          9215,
+          98,
+          20
+        ]
+      ],
+      [
+        "Vendas e pedidos",
+        [
+          809,
+          9186,
+          101,
+          20
+        ]
+      ],
+      [
+        "VTEX + Analytics",
+        [
+          809,
+          9215,
+          96,
+          20
+        ]
+      ],
+      [
+        "Jornada de compra",
+        [
+          809,
+          9243,
+          110,
+          20
+        ]
+      ],
+      [
+        "Visão da operação",
+        [
+          997,
+          9186,
+          106,
+          20
+        ]
+      ],
+      [
+        "Dados com contexto",
+        [
+          997,
+          9215,
+          119,
+          20
+        ]
+      ],
+      [
+        "Gestão",
+        [
+          1184,
+          9186,
+          40,
+          20
+        ]
+      ],
+      [
+        "Operação",
+        [
+          1184,
+          9215,
+          56,
+          20
+        ]
+      ],
+      [
+        "Marketing",
+        [
+          1184,
+          9243,
+          59,
+          20
+        ]
+      ],
+      [
+        "Telas do produto",
+        [
+          1372,
+          9186,
+          97,
+          20
+        ]
+      ],
+      [
+        "Perguntas frequentes",
+        [
+          1372,
+          9215,
+          122,
+          20
+        ]
+      ],
+      [
+        "Sobre a plataforma",
+        [
+          384,
+          9346,
+          101,
+          19
+        ]
+      ]
+    ],
+    "copy": [],
+    "errors": []
+  }
+}

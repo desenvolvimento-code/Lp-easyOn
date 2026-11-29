@@ -1,0 +1,23 @@
+{
+  "desktop": {
+    "background": "rgba(0, 0, 0, 0)",
+    "shadow": "none",
+    "blur": "none",
+    "border": "0px",
+    "gap": 10,
+    "barHeight": 2,
+    "transform": "matrix(0.0819, 0, 0, 1, 0, 0)",
+    "overflow": false
+  },
+  "mobile": {
+    "background": "rgba(0, 0, 0, 0)",
+    "shadow": "none",
+    "blur": "none",
+    "border": "0px",
+    "gap": 10,
+    "barHeight": 2,
+    "transform": "matrix(0.0634, 0, 0, 1, 0, 0)",
+    "overflow": false
+  },
+  "errors": []
+}

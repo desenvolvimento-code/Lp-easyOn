@@ -1,0 +1,296 @@
+.coverage-demo-wrap {
+  min-width: 0;
+  align-self: center;
+  container-type: inline-size;
+}
+
+.coverage-demo {
+  display: grid;
+  gap: 18px;
+  padding: clamp(14px, 4.8cqi, 25px);
+  background:
+    radial-gradient(ellipse at 14% 0%, var(--eo-light), transparent 55%),
+    linear-gradient(150deg, var(--eo-surface), var(--eo-bg-secondary) 75%);
+  color: var(--eo-text);
+  border: 1px solid var(--eo-border-raised);
+  border-radius: var(--eo-radius-panel);
+  box-shadow: var(--eo-glass-inner), var(--eo-shadow-soft);
+  transition: border-color var(--eo-duration-surface), box-shadow var(--eo-duration-surface);
+}
+
+.coverage-demo:focus-within {
+  border-color: var(--eo-border-active);
+}
+
+.coverage-demo-heading {
+  display: grid;
+  gap: 6px;
+}
+
+.coverage-demo-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.coverage-demo-title h4 {
+  margin: 0;
+  font-size: clamp(17px, 4.4cqi, 22px);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+
+.coverage-demo-title span,
+.coverage-demo-context {
+  color: var(--eo-text-on-glass);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.coverage-demo-heading p {
+  color: var(--eo-text-on-glass);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.coverage-demo-segments {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  margin: 0;
+  padding: 3px;
+  background: var(--eo-bg);
+  border: 1px solid var(--eo-border);
+  border-radius: 11px;
+}
+
+.coverage-demo-segments label {
+  position: relative;
+  cursor: pointer;
+}
+
+.coverage-demo-segments span {
+  display: grid;
+  place-items: center;
+  min-height: 38px;
+  padding: 4px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: var(--eo-text-on-glass);
+  font-size: 12px;
+  line-height: 1.15;
+  text-align: center;
+  transition: background-color var(--eo-duration-fast), color var(--eo-duration-fast), border-color var(--eo-duration-fast);
+}
+
+.coverage-demo-segments input:checked + span {
+  background: var(--eo-surface-interactive);
+  border-color: var(--eo-border-raised);
+  color: var(--eo-white);
+}
+
+.coverage-demo-segments input:focus-visible + span,
+.coverage-demo-details summary:focus-visible {
+  outline: 2px solid var(--eo-white);
+  outline-offset: 2px;
+}
+
+.coverage-demo-reading {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(8px, 4cqi, 22px);
+}
+
+.coverage-demo-gauge {
+  display: grid;
+  place-items: center;
+  width: min(100%, 148px);
+  aspect-ratio: 1;
+  justify-self: center;
+}
+
+.coverage-demo-gauge > * {
+  grid-area: 1 / 1;
+}
+
+.coverage-demo-gauge svg {
+  display: block;
+  width: 100%;
+  fill: none;
+  stroke-width: 6;
+}
+
+.coverage-demo-track {
+  stroke: var(--eo-surface-interactive);
+}
+
+.coverage-demo-arc {
+  stroke-linecap: round;
+}
+
+.coverage-demo-score {
+  display: grid;
+  gap: 4px;
+  text-align: center;
+}
+
+.coverage-demo-score span {
+  font-size: clamp(22px, 8.5cqi, 40px);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.05em;
+  line-height: 1;
+}
+
+.coverage-demo-score small {
+  color: var(--eo-text-on-glass);
+  font-size: clamp(8px, 2.6cqi, 11px);
+  line-height: 1.15;
+}
+
+.coverage-demo-metrics {
+  display: grid;
+  gap: 6px;
+}
+
+.coverage-demo-metrics div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid var(--eo-border);
+  border-radius: 9px;
+  background: var(--eo-highlight-soft);
+  transition: background-color var(--eo-duration-fast), border-color var(--eo-duration-fast);
+}
+
+.coverage-demo-metrics dt {
+  color: var(--eo-text-on-glass);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.coverage-demo-metrics dd {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.coverage-demo p.coverage-demo-context {
+  margin-top: 10px;
+}
+
+.coverage-demo-details {
+  border-top: 1px solid var(--eo-border);
+}
+
+.coverage-demo-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 41px;
+  padding-top: 3px;
+  border-radius: 4px;
+  color: var(--eo-silver);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  list-style: none;
+  transition: color var(--eo-duration-fast);
+}
+
+.coverage-demo-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.coverage-demo-details summary svg {
+  transition: transform var(--eo-duration-fast);
+}
+
+.coverage-demo-details[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.coverage-demo-examples {
+  display: grid;
+  gap: 8px;
+  padding-top: 8px;
+  color: var(--eo-text-on-glass);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.coverage-demo-examples dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3px 10px;
+  padding: 7px 0;
+  border-top: 1px solid var(--eo-border);
+}
+
+.coverage-demo-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@container (max-width: 380px) {
+  .coverage-demo {
+    gap: 13px;
+  }
+
+  .coverage-demo-metrics div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 7px 8px;
+  }
+
+  .coverage-demo-metrics dt,
+  .coverage-demo-segments span {
+    font-size: 11px;
+  }
+
+  .coverage-demo-metrics dd {
+    font-size: 16px;
+  }
+}
+
+@media (hover: hover) {
+  .coverage-demo:hover {
+    border-color: var(--eo-border-active);
+    box-shadow: var(--eo-glass-inner), var(--eo-shadow-elevated), 0 0 30px -14px var(--eo-light);
+  }
+
+  .coverage-demo-segments label:hover input:not(:checked) + span,
+  .coverage-demo-metrics div:hover {
+    background: var(--eo-hover);
+    border-color: var(--eo-border-raised);
+    color: var(--eo-white);
+  }
+
+  .coverage-demo-details summary:hover {
+    color: var(--eo-white);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coverage-demo,
+  .coverage-demo :is(.coverage-demo-segments span, .coverage-demo-metrics div, summary, summary svg) {
+    transition: none;
+  }
+}

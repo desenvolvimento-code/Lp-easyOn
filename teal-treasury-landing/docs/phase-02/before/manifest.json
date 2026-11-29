@@ -1,0 +1,455 @@
+{
+  "semantic": [
+    {
+      "tag": "A",
+      "text": "EasyOn",
+      "href": "#"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Plataforma",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Vendas e pedidosAcompanhe os indicadores da sua loja.",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "VTEX + AnalyticsEntenda pedidos, origens e campanhas.",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "Jornada de compraEncontre etapas que pedem atenção.",
+      "href": "#coverage"
+    },
+    {
+      "tag": "A",
+      "text": "Benefícios",
+      "href": "#benefits"
+    },
+    {
+      "tag": "A",
+      "text": "Por dentro",
+      "href": "#resources"
+    },
+    {
+      "tag": "A",
+      "text": "Acesse sua conta",
+      "href": "https://easyon-painel.vercel.app/auth"
+    },
+    {
+      "tag": "A",
+      "text": "Conheça o EasyOn",
+      "href": "#features"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Vendas e pedidos",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "VTEX + Analytics",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "Jornada de compra",
+      "href": "#coverage"
+    },
+    {
+      "tag": "A",
+      "text": "Benefícios",
+      "href": "#benefits"
+    },
+    {
+      "tag": "A",
+      "text": "Por dentro",
+      "href": "#resources"
+    },
+    {
+      "tag": "A",
+      "text": "Acesse sua conta",
+      "href": "https://easyon-painel.vercel.app/auth"
+    },
+    {
+      "tag": "H1",
+      "text": "Seu e-commerce,uma visão completa",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Vendas, pedidos e jornada de compra em um só painel. Entenda os indicadores do seu e-commerce e tome decisões com mais clareza.",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Conheça as funcionalidades",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "Explore a plataforma",
+      "href": "https://easyon-painel.vercel.app/auth"
+    },
+    {
+      "tag": "P",
+      "text": "Interface real do EasyOn · capturas com dados demonstrativos",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Seu e-commerce gera dados todos os dias. Com o EasyOn, vendas, aquisição e conversão ganham contexto em um mesmo lugar, para você acompanhar a loja e saber onde investigar.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Jornada de compra · dados ilustrativos",
+      "href": null
+    },
+    {
+      "tag": "H3",
+      "text": "Sua operação, em uma visão",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Acompanhe valor dos pedidos, ticket médio, faturados e evolução das vendas. Consulte situações e pedidos recentes, escolha o período e organize os quadros do painel conforme sua rotina.",
+      "href": null
+    },
+    {
+      "tag": "H3",
+      "text": "Pedidos e origens, lado a lado",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Compare os pedidos da VTEX com as transações do Google Analytics 4. Consulte correspondências por identificador e analise origens, mídias e campanhas para compreender a aquisição da sua loja.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Jornada de compra · dados ilustrativos",
+      "href": null
+    },
+    {
+      "tag": "H3",
+      "text": "Entenda onde a compra para",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Explore a jornada do acesso à compra, compare períodos e veja o checkout por dispositivo. Identifique as etapas em que as pessoas deixam de avançar e reúna contexto para investigar oportunidades de melhoria.",
+      "href": null
+    },
+    {
+      "tag": "H2",
+      "text": "Da venda à conversão,cada etapa à vista",
+      "href": null
+    },
+    {
+      "tag": "H3",
+      "text": "O número certo.A leitura completa.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Veja pedidos, sessões e compras com os critérios de cada fonte. Compare períodos e dispositivos para identificar o que merece atenção.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Pedidos da VTEX e compras do GA4 têm critérios diferentes. O EasyOn explicita essa distinção para apoiar sua análise.",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Conheça as funcionalidades",
+      "href": "#features"
+    },
+    {
+      "tag": "P",
+      "text": "Captura real do protótipo em modo demonstrativo. Os números são ilustrativos.",
+      "href": null
+    },
+    {
+      "tag": "H2",
+      "text": "Dados conectados. Decisões melhores.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Para quem acompanha o e-commerce todos os dias:",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Indicadores que respeitam o contexto",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "O painel diferencia pedidos VTEX, sessões e compras GA4. Períodos, moedas e critérios de leitura aparecem junto dos indicadores para apoiar a interpretação dos dados.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Conheça a plataforma e avalie as funcionalidades para a rotina da sua loja.",
+      "href": null
+    },
+    {
+      "tag": "H2",
+      "text": "Conheça melhoro EasyOn",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "O que é o EasyOn?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "É uma plataforma para acompanhar o e-commerce em um painel: indicadores de vendas, consulta de pedidos, análise de origens e jornada de compra.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Para quem a plataforma foi desenvolvida?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "As funcionalidades atendem à rotina de gestores de lojas virtuais e equipes de e-commerce, operação e marketing que precisam analisar vendas, pedidos, aquisição e conversão.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Quais indicadores posso acompanhar?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "O painel apresenta valor dos pedidos, pedidos faturados, ticket médio, situações e evolução dos pedidos. As áreas de análise também apresentam sessões, compras e receita GA4, origens e etapas da jornada.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Como funciona a comparação entre VTEX e GA4?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "A área VTEX + Analytics apresenta a correspondência entre o identificador do pedido e o transaction_id do GA4, além de registros sem correspondência. As fontes têm critérios diferentes: os valores não são automaticamente equivalentes e uma diferença, sozinha, não comprova uma falha.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Posso analisar a jornada por dispositivo?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Sim. A área de CRO apresenta a jornada de compra, o checkout e a compra rápida, com recortes por celular, computador e tablet, além de comparação com o período anterior.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "As imagens mostram resultados de clientes?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Não. São capturas reais da interface do EasyOn em modo de demonstração. Todos os números e registros exibidos nas imagens são ilustrativos e não representam resultados de clientes.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "CRM e ERP já estão disponíveis para uso operacional?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "No protótipo explorado, essas áreas apresentam telas demonstrativas. O mesmo vale para envios de e-mail e WhatsApp, documentos fiscais e movimentações de estoque. A disponibilidade operacional precisa ser confirmada com a equipe do EasyOn.",
+      "href": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Como acessar o EasyOn?",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Use o botão Acesse sua conta ou Explore a plataforma para abrir o ambiente de acesso do EasyOn. Esta página apresenta o produto; o acesso à plataforma acontece no painel.",
+      "href": null
+    },
+    {
+      "tag": "H2",
+      "text": "Sua próxima decisãocomeça com clareza",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Conheça o painel que aproxima os dados da rotina do seu e-commerce.",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Explore a plataforma",
+      "href": "https://easyon-painel.vercel.app/auth"
+    },
+    {
+      "tag": "A",
+      "text": "Veja as funcionalidades",
+      "href": "#features"
+    },
+    {
+      "tag": "H2",
+      "text": "Sua loja em movimento.Sua visão, conectada.",
+      "href": null
+    },
+    {
+      "tag": "P",
+      "text": "Do pedido à jornada de compra, acompanhe o que acontece no seu e-commerce e reúna informações para orientar as próximas decisões.",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Conheça o painel EasyOn",
+      "href": "https://easyon-painel.vercel.app/auth"
+    },
+    {
+      "tag": "H2",
+      "text": "Por dentro do EasyOnConheça as telas da plataforma",
+      "href": null
+    },
+    {
+      "tag": "A",
+      "text": "Vendas e indicadores da sua lojaVisão geral",
+      "href": "#dashboard"
+    },
+    {
+      "tag": "A",
+      "text": "Pedidos e suas situaçõesOperação",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "Pedidos, origens e campanhasAquisição",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "O caminho até a compraConversão",
+      "href": "#coverage"
+    },
+    {
+      "tag": "A",
+      "text": "EasyOn",
+      "href": "#"
+    },
+    {
+      "tag": "A",
+      "text": "Conheça o EasyOn",
+      "href": "#dashboard"
+    },
+    {
+      "tag": "A",
+      "text": "Acesse sua conta",
+      "href": "https://easyon-painel.vercel.app/auth"
+    },
+    {
+      "tag": "A",
+      "text": "Vendas e pedidos",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "VTEX + Analytics",
+      "href": "#features"
+    },
+    {
+      "tag": "A",
+      "text": "Jornada de compra",
+      "href": "#coverage"
+    },
+    {
+      "tag": "A",
+      "text": "Visão da operação",
+      "href": "#benefits"
+    },
+    {
+      "tag": "A",
+      "text": "Dados com contexto",
+      "href": "#coverage"
+    },
+    {
+      "tag": "A",
+      "text": "Gestão",
+      "href": "#pricing"
+    },
+    {
+      "tag": "A",
+      "text": "Operação",
+      "href": "#pricing"
+    },
+    {
+      "tag": "A",
+      "text": "Marketing",
+      "href": "#pricing"
+    },
+    {
+      "tag": "A",
+      "text": "Telas do produto",
+      "href": "#resources"
+    },
+    {
+      "tag": "A",
+      "text": "Perguntas frequentes",
+      "href": "#faq"
+    },
+    {
+      "tag": "A",
+      "text": "Sobre a plataforma",
+      "href": "#faq"
+    },
+    {
+      "tag": "P",
+      "text": "EasyOn. As imagens desta página são capturas reais do protótipo com dados demonstrativos. Valores, pessoas e registros das capturas são ilustrativos e não representam resultados de clientes. A disponibilidade de módulos e conexões deve ser confirmada para cada operação.",
+      "href": null
+    }
+  ],
+  "assets": {
+    "public/brand/easyOn.svg": "30e3613f87b8817c32dc07867516c86cc8768bfc85c2d0ce5c954c3c13c79a27",
+    "public/brand/easyOnblk.svg": "9cf627c9d4994daa4e6b8ed21bb697b010c742890aa4bb71d173244acff3bca2",
+    "public/brand/favicon.svg": "c342964712c04b8dafb1a96b8f6e10d23d364ef4c6c608d6297f10f4d89183eb",
+    "public/brand/icon.svg": "946106f0e44eef581542e349cf216ff68027beb89171836e7389095b1e5497a7",
+    "public/images/easyon/analytics-mobile.webp": "844a937b9718d3d6c72b38c11d260e14c8ee7632610cb2759b4c38120f5792e5",
+    "public/images/easyon/analytics-origem.webp": "c3e1d39e8c1b8db75a8aa354c6a2dacac2561f56da4ca14732a7ae6d82cff61a",
+    "public/images/easyon/analytics-performance.webp": "a34ece74e0f0212ccd9158d32abd9ac010bcca6bd0540dab1605cfa4403e49da",
+    "public/images/easyon/crm-clientes.webp": "0a646d16cd6c850ed4284612beda29f8ad77e3445fe74b170f613d3ff659de15",
+    "public/images/easyon/cro-jornada.webp": "1b7701fd572f2f2cba2ba4f9f9cc2de9ea5aed924ccccddca2ae1e7b524b84c5",
+    "public/images/easyon/cro-melhorias.webp": "fc3926816a98835bdff49ca50c6556ea02bdbb619f6069b331c4b9317cc60e7c",
+    "public/images/easyon/dashboard-mobile.webp": "f224d624ac43409d878795059f0d116fa90e8f90fed6c83e67a109c5e03b00ff",
+    "public/images/easyon/dashboard.webp": "ed08f36707301fa5cfb1d143f7ebad37b418a7b33a592f068b08d81ca8c24cbf",
+    "public/images/easyon/devolucoes.webp": "7f1a464ab512f07fdb3027972cfe2ccf348d564eed512eb8680dde676ec8010a",
+    "public/images/easyon/erp-estoque.webp": "5c551223a5b2f086ba774914264a3232d26eb78d28cac317fc9ddc88b44499e5",
+    "public/images/easyon/pedidos.webp": "e663012b78f616ab0dd8d99fceb52c0f36cc67a4b32621a85627854bc8d16ed8",
+    "public/images/easyon/details/checkout-dispositivo.webp": "4ef76cc6650545991a01c5ba6edb300808b47edef6f37641384b0bcbdd1da511",
+    "public/images/easyon/details/conciliacao.webp": "4194eaaf74d0380dce021f78166f165a5e58100daca7237b1741507ea0841e74",
+    "public/images/easyon/details/funil-compra.webp": "03412432efa92691294b4e0228381a81867f27865043e2a65e7f3f21e345fac5",
+    "public/images/easyon/details/funil-mobile.webp": "c4254d8c18f00c6cee0fe0c986bc7c4bbed51e7c2771d1bd8b46659a7b932d90",
+    "public/images/easyon/details/funil-tablet.webp": "13fc0fbd0d6a13b5031262426ab132676068a72efdea456081e864c46774826d",
+    "public/images/easyon/details/pedidos-faturados.webp": "e8ff4fdd648900e35632eec25a157d57054312cd4b7dbebe308ae3b84c0c253a",
+    "public/images/easyon/details/pedidos-situacao.webp": "e317e4b6f1f747fd997b8d9b2642e0cf7c41032b322ec29c0a22d9bb3d281cf6",
+    "public/images/easyon/details/ticket-medio.webp": "245f94d4cfc9acaad76998c624b573d0ebd2bc872918c6659549d4eab8f5e0bd"
+  },
+  "componentHash": "ef19e8a8daec17991034d32e344cf8bdff76dbdec569c86454728912ab7c0b5c"
+}
