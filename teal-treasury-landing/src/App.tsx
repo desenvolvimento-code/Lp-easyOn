@@ -11,7 +11,8 @@ import { EasyOnChat } from "./EasyOnChat"
 import "./easyon-mobile.css"
 
 export const PLATFORM_URL = "https://easyon-painel.vercel.app/auth"
-const images = "/images/easyon/"
+const assets = import.meta.env.BASE_URL
+const images = assets + "images/easyon/"
 
 function Shot({ src, alt }: { src: string; alt: string }) {
   return <img src={images + src + ".webp"} alt={alt} loading="lazy" decoding="async" />
@@ -51,7 +52,7 @@ function Landing() {
     brand="easyOn"
     palette={easyOnPalette}
     overlay={<EasyOnChat />}
-    logo={<img className="easyon-logo" src="/brand/easyOn-padded-6x.png" alt="" width="732" height="228" />}
+    logo={<img className="easyon-logo" src={assets + "brand/easyOn-padded-6x.png"} alt="" width="732" height="228" />}
     nav={{
       productsLabel: "Plataforma",
       products: [
@@ -148,7 +149,7 @@ function Landing() {
       title: "Sua loja em movimento.\nSua visão, *conectada.*",
       text: "Do pedido à jornada de compra, acompanhe o que acontece no seu e-commerce e reúna informações para orientar as próximas decisões.",
       link: { label: "Conheça o painel easyOn", href: PLATFORM_URL },
-      mark: "/brand/icon.svg",
+      mark: assets + "brand/icon.svg",
     }}
     resources={{ visual: <ProductExpansion /> }}
     footer={{

@@ -26,7 +26,7 @@ function ChatIcon({ name }: { name: keyof typeof iconPaths }) {
 }
 
 function ChatMark() {
-  return <img className="easyon-chat-mark" src="/brand/icon.svg" alt="" width="20" height="24" />
+  return <img className="easyon-chat-mark" src={import.meta.env.BASE_URL + "brand/icon.svg"} alt="" width="20" height="24" />
 }
 
 function useClearLandingControls(launcherRef: RefObject<HTMLButtonElement | null>) {

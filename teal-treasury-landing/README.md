@@ -65,9 +65,9 @@ As capturas e os relatórios atuais ficam em `docs/phase-02/after/`, e a versão
 
 A [validação da Fase 09](docs/phase-09/VALIDACAO.md) reúne as capturas responsivas, a comparação desktop e os resultados dos testes mobile.
 
-## Publicação futura
+## Publicação no GitHub Pages
 
-Nenhum deploy foi realizado. Antes de publicar, definir domínio e URL pública para imagens Open Graph absolutas, política de privacidade, termos e canal comercial. O endereço da plataforma continua independente do site comercial.
+O [workflow de publicação](../.github/workflows/pages.yml) gera o build com o caminho do GitHub Pages, ajusta a imagem de compartilhamento e publica a pasta `dist/` após cada push para `main`.
 
 ## Segurança
 

@@ -10,4 +10,4 @@ npm run dev -- --port 5173
 
 Acesse http://127.0.0.1:5173. A referência original está disponível em http://127.0.0.1:5173/referencia apenas durante o desenvolvimento.
 
-Não foi realizado deploy. Credenciais e sessões do protótipo não são necessárias para executar a landing.
+O workflow [GitHub Pages](.github/workflows/pages.yml) publica o build de produção da landing em cada push para `main`.
